@@ -15,9 +15,7 @@ def main():
 
     # Generate report
     process_id = generate_report(
-        access_token=access_token,
-        data_inicial="2026-11-10",
-        data_final="2026-12-10"
+        access_token=access_token
     )
 
     print(f"Process ID: {process_id}")

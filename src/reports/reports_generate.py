@@ -1,11 +1,11 @@
 import os
 import requests
 
+from datetime import date, timedelta
+
 
 def generate_report(
-    access_token: str,
-    data_inicial: str,
-    data_final: str
+    access_token: str
 ) -> str:
 
     api_url = os.getenv("API_URL")
@@ -13,12 +13,16 @@ def generate_report(
     if not api_url:
         raise ValueError("API_URL não configurada.")
 
+    hoje = date.today()
+    data_inicial = hoje - timedelta(days=60)
+
+    period = {
+        "start": data_inicial.strftime("%Y-%m-%d"),
+        "end": hoje.strftime("%Y-%m-%d")
+    }
     payload = {
         "resource": "generate_report",
-        "period": {
-            "start": data_inicial,
-            "end": data_final
-        },
+        "period": period,
         "access_token": access_token
     }
 

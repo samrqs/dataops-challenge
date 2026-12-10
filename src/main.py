@@ -1,9 +1,8 @@
-
 from src.clients.auth_client import get_access_token
 from src.reports.reports_generate import generate_report
 from src.reports.reports_check import check_report
-
-
+from src.reports.reports_get_data import get_report_data
+from src.reports.reports_storage import save_media_performance
 
 def main():
 
@@ -21,13 +20,23 @@ def main():
     print(f"Process ID: {process_id}")
 
     # Check report
-    result = check_report(
+    status = check_report(
         access_token=access_token,
         process_id=process_id
     )
 
-    print(f"Relatório pronto: {result['ready']}")
-    print(f"Criado em: {result['created_at']}")
+    if not status["ready"]:
+        raise RuntimeError("Relatório ainda não está disponível.")
+
+    # Get media_performance
+    media_data = get_report_data(
+        access_token=access_token,
+        process_id=process_id,
+        report_type="media_performance"
+    )
+    
+    save_media_performance(media_data)
+
 
 if __name__ == "__main__":
     main()

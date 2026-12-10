@@ -23,14 +23,18 @@ dataops_challenge/
 |   ├── reports/
 |   |   ├── __init__.py
 |   |   ├── reports_check.py
-|   |   └── reports_generate.py
+|   |   ├── reports_generate.py
+|   |   ├── reports_get_data.py
+|   |   └── reports_storage.py
 │   ├── __init__.py
 │   └── main.py
 |
 ├── tests/
 |   ├── test_auth_client.py
 |   ├── test_reports_check.py
-│   └── test_reports_generate.py
+|   ├── test_reports_generate.py
+|   ├── test_reports_get_data.py
+│   └── test_reports_storage.py
 │
 ├── .env
 ├── .gitignore
@@ -137,9 +141,42 @@ A implementação está localizada em:
 
 `src/reports/reports_check.py`
 
+## Extração de dados
+
+Após a conclusão do processamento (`ready = true`), o pipeline realiza a extração dos dados por meio do endpoint `get_data`.
+
+A requisição utiliza o `process_id` retornado durante a geração do relatório, o token de autenticação e o tipo de relatório desejado.
+
+### Tipos de relatórios
+
+A extração contempla três categorias:
+
+**1. Transactions**
+
+Retorna um objeto JSON em que cada chave representa um `transaction_id`, contendo a data da transação e os dados associados ao usuário (`user_data`).
+
+**2. Products**
+
+Retorna uma lista de objetos associados às transações. Cada transação pode conter múltiplos produtos.
+
+**3. Media Performance**
+
+Retorna uma lista de registros com informações de desempenho das campanhas de mídia.
+
+### Processo de extração
+
+1. Verificação da disponibilidade do relatório por meio do endpoint `check_report`.
+2. Aguardo até que o processamento seja concluído (`ready = true`).
+3. Solicitação dos dados de cada categoria utilizando o endpoint `get_data`.
+4. Organização dos resultados por tipo de relatório.
+
+A implementação está localizada em:
+
+`src/reports/reports_get_data.py`
+
 ## Testes
 
-Os testes automatizados são implementados com Pytest.
+Os testes automatizados utilizam Pytest e mocks para simular as respostas da API, validando os três formatos de retorno e os parâmetros enviados nas requisições.
 
 Para executar:
 
@@ -147,4 +184,4 @@ Para executar:
 python -m pytest tests/ -v
 ```
 
-Os testes de autenticação utilizam mocks para simular a resposta do endpoint e validar o retorno do token.
+**Observação:** os dados são inicialmente preservados em seu formato original, permitindo sua posterior transformação e armazenamento em uma camada de dados tratados.

@@ -37,16 +37,47 @@ def get_report_data(
         "Content-Type": "application/json"
     }
 
-    response = requests.post(
-        api_url,
-        json=payload,
-        headers=headers,
-        timeout=60
-    )
+    try:
+        response = requests.post(
+            api_url,
+            json=payload,
+            headers=headers,
+            timeout=60
+        )
 
-    response.raise_for_status()
+        response.raise_for_status()
 
-    return response.json()
+    except requests.exceptions.HTTPError as exc:
+        raise RuntimeError(
+            f"Falha ao recuperar relatório {report_type}: erro HTTP."
+        ) from exc
+
+    except requests.exceptions.Timeout as exc:
+        raise RuntimeError(
+            f"Falha ao recuperar relatório {report_type}: timeout."
+        ) from exc
+
+    except requests.exceptions.ConnectionError as exc:
+        raise RuntimeError(
+            f"Falha ao recuperar relatório {report_type}: "
+            "não foi possível conectar à API."
+        ) from exc
+
+    try:
+        result = response.json()
+    except ValueError as exc:
+        raise ValueError(
+            f"Falha ao recuperar relatório {report_type}: "
+            "resposta não é um JSON válido."
+        ) from exc
+
+    if not isinstance(result, (dict, list)):
+        raise ValueError(
+            f"Falha ao recuperar relatório {report_type}: "
+            "formato de resposta inválido."
+        )
+
+    return result
 
 
 def get_all_reports_data(

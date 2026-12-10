@@ -28,18 +28,50 @@ def check_report(
 
     for attempt in range(1, max_attempts + 1):
 
-        response = requests.post(
-            api_url,
-            json=payload,
-            headers=headers,
-            timeout=30
-        )
+        try:
+            response = requests.post(
+                api_url,
+                json=payload,
+                headers=headers,
+                timeout=30
+            )
 
-        response.raise_for_status()
+            response.raise_for_status()
 
-        result = response.json()
+        except requests.exceptions.HTTPError as exc:
+            raise RuntimeError(
+                f"Falha ao consultar relatório {process_id}: erro HTTP."
+            ) from exc
 
-        if result["ready"]:
+        except requests.exceptions.Timeout as exc:
+            raise RuntimeError(
+                f"Falha ao consultar relatório {process_id}: timeout."
+            ) from exc
+
+        except requests.exceptions.ConnectionError as exc:
+            raise RuntimeError(
+                f"Falha ao consultar relatório {process_id}: "
+                "não foi possível conectar à API."
+            ) from exc
+
+        try:
+            result = response.json()
+        except ValueError as exc:
+            raise ValueError(
+                "Falha ao consultar relatório: resposta não é um JSON válido."
+            ) from exc
+
+        if not isinstance(result, dict):
+            raise ValueError(
+                "Falha ao consultar relatório: formato de resposta inválido."
+            )
+
+        if "ready" not in result:
+            raise ValueError(
+                "Falha ao consultar relatório: campo 'ready' ausente."
+            )
+
+        if result.get("ready") is True:
             print("Relatório pronto para extração!")
             return result
 

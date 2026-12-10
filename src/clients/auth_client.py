@@ -22,18 +22,57 @@ def get_access_token():
         }
     }
 
-    response = requests.post(
-        token_url,
-        json=data,
-        timeout=30
-    )
+    try:
+        response = requests.post(
+            token_url,
+            json=data,
+            timeout=30
+        )
 
-    response.raise_for_status()
+        response.raise_for_status()
 
-    token_data = response.json()
+    except requests.exceptions.HTTPError as exc:
+        raise RuntimeError(
+            "Falha na autenticação: erro HTTP ao solicitar token."
+        ) from exc
+
+    except requests.exceptions.Timeout as exc:
+        raise RuntimeError(
+            "Falha na autenticação: tempo limite excedido."
+        ) from exc
+
+    except requests.exceptions.ConnectionError as exc:
+        raise RuntimeError(
+            "Falha na autenticação: não foi possível conectar à API."
+        ) from exc
+
+    try:
+        token_data = response.json()
+        
+        if not isinstance(token_data, dict):
+            raise ValueError(
+                "Falha na autenticação: formato de resposta inválido."
+            )
+        
+    except ValueError as exc:
+        raise ValueError(
+            "Falha na autenticação: resposta da API não é um JSON válido."
+        ) from exc
+
+    required_fields = ["access_token", "token_type", "expires_in"]
+
+    missing_fields = [
+        field for field in required_fields
+        if field not in token_data
+    ]
+
+    if missing_fields:
+        raise ValueError(
+            f"Falha na autenticação: campos ausentes na resposta: {missing_fields}"
+        )
 
     return {
-        "access_token": token_data["access_token"],
-        "token_type": token_data["token_type"],
-        "expires_in": token_data["expires_in"]
+        "access_token": token_data.get("access_token"),
+        "token_type": token_data.get("token_type"),
+        "expires_in": token_data.get("expires_in")
     }

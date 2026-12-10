@@ -1,3 +1,5 @@
+from pathlib import Path
+
 from src.clients.auth_client import get_access_token
 from src.reports.reports_generate import generate_report
 from src.reports.reports_check import check_report
@@ -19,6 +21,11 @@ def main():
     )
 
     print(f"Process ID: {process_id}")
+
+    Path("data/processed").mkdir(parents=True, exist_ok=True)
+
+    with open("data/processed/process_id.txt", "w") as file:
+        file.write(str(process_id))
 
     # Check report
     status = check_report(

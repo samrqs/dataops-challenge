@@ -1,3 +1,6 @@
+from datetime import datetime
+
+
 def merge_transactions_products(
     transactions: dict,
     products: list
@@ -16,10 +19,14 @@ def merge_transactions_products(
 
         user_data = transaction["user_data"]
 
+        formatted_date = format_transaction_date(
+            transaction["date"]
+        )
+
         for product in product_transaction["products"]:
             merged_data.append({
                 "transaction_id": transaction_id,
-                "date": transaction["date"],
+                "date": formatted_date,
                 "user_city": user_data["city"],
                 "user_state": user_data["state"],
                 "SKU": product["SKU"],
@@ -30,3 +37,20 @@ def merge_transactions_products(
             })
 
     return merged_data
+
+def format_transaction_date(date_string: str) -> str:
+    formatos = [
+        "%Y-%m-%d %H:%M:%S",
+        "%d/%m/%Y"
+    ]
+
+    for formato in formatos:
+        try:
+            date_obj = datetime.strptime(date_string, formato)
+            return date_obj.strftime("%d/%m/%Y")
+        except ValueError:
+            continue
+
+    raise ValueError(
+        f"Formato de data não reconhecido: {date_string}"
+    )

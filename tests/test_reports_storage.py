@@ -1,11 +1,14 @@
 import csv
 
-from src.reports.reports_storage import save_media_performance
+from src.reports import reports_storage
 
 
 def test_save_media_performance(tmp_path, monkeypatch):
-
-    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(
+        reports_storage,
+        "DATA_PROCESSED_DIR",
+        tmp_path / "data" / "processed"
+    )
 
     data = [
         {
@@ -18,9 +21,9 @@ def test_save_media_performance(tmp_path, monkeypatch):
         }
     ]
 
-    result = save_media_performance(data)
+    result = reports_storage.save_media_performance(data)
 
-    output_file = tmp_path / "data/processed/media_performance.csv"
+    output_file = tmp_path / "data" / "processed" / "media_performance.csv"
 
     assert output_file.exists()
     assert result == str(output_file.resolve())

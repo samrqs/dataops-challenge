@@ -1,16 +1,12 @@
-import json
-from pathlib import Path
 import csv
 
-import csv
-from pathlib import Path
+from src.config import DATA_PROCESSED_DIR
 
 
 def save_media_performance(data: list) -> str:
-    output_dir = Path("data/processed")
-    output_dir.mkdir(parents=True, exist_ok=True)
+    DATA_PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
 
-    output_file = output_dir / "media_performance.csv"
+    file_path = DATA_PROCESSED_DIR / "media_performance.csv"
 
     fieldnames = [
         "date",
@@ -21,26 +17,22 @@ def save_media_performance(data: list) -> str:
         "cost"
     ]
 
-    with output_file.open(
+    with file_path.open(
         "w",
         encoding="utf-8",
         newline=""
     ) as file:
-        writer = csv.DictWriter(
-            file,
-            fieldnames=fieldnames
-        )
-
+        writer = csv.DictWriter(file, fieldnames=fieldnames)
         writer.writeheader()
         writer.writerows(data)
 
-    return str(output_file.resolve())
+    return str(file_path.resolve())
+
 
 def save_transactions_products(data: list) -> str:
-    output_dir = Path("data/processed")
-    output_dir.mkdir(parents=True, exist_ok=True)
+    DATA_PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
 
-    output_file = output_dir / "transactions_products.csv"
+    output_file = DATA_PROCESSED_DIR / "transactions_products.csv"
 
     fieldnames = [
         "transaction_id",
@@ -59,11 +51,7 @@ def save_transactions_products(data: list) -> str:
         encoding="utf-8",
         newline=""
     ) as file:
-        writer = csv.DictWriter(
-            file,
-            fieldnames=fieldnames
-        )
-
+        writer = csv.DictWriter(file, fieldnames=fieldnames)
         writer.writeheader()
         writer.writerows(data)
 

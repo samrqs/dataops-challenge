@@ -1,13 +1,16 @@
-import pandas as pd
 
-from pathlib import Path
+import pandas as pd
 from google.cloud import bigquery
 
+from src.config import (
+    BASE_DIR,
+    DATA_RAW_DIR,
+    DATA_PROCESSED_DIR
+)
 
 PROJECT_ID = "dataops-challenge-2026"
 DATASET_ID = "dataops_challenge"
 
-BASE_DIR = Path(__file__).resolve().parents[2]
 SQL_DIR = BASE_DIR / "sql"
 
 
@@ -62,7 +65,6 @@ class BigQueryManager:
         """Cria a view com a taxonomia das campanhas."""
 
         query = self.load_sql("01_split_taxonomia.sql")
-
         self.client.query(query).result()
 
         print("View vw_media_performance criada com sucesso.")
@@ -71,7 +73,6 @@ class BigQueryManager:
         """Cria a view com o planejamento expandido por dia."""
 
         query = self.load_sql("02_planejado_diario.sql")
-
         self.client.query(query).result()
 
         print("View vw_planejado_diario criada com sucesso.")
@@ -80,7 +81,6 @@ class BigQueryManager:
         """Cria a view consolidada de planejado e realizado."""
 
         query = self.load_sql("03_planejado_realizado.sql")
-
         self.client.query(query).result()
 
         print("View vw_planejado_realizado criada com sucesso.")
@@ -89,11 +89,10 @@ class BigQueryManager:
         """Exporta a view consolidada para CSV local."""
 
         query = self.load_sql("04_export_consolidado.sql")
-
         dataframe = self.client.query(query).to_dataframe()
 
         output_path = (
-            BASE_DIR / "data" / "processed" / "planejado_realizado.csv"
+            DATA_PROCESSED_DIR / "planejado_realizado.csv"
         )
 
         output_path.parent.mkdir(parents=True, exist_ok=True)
@@ -113,12 +112,12 @@ def main():
     manager = BigQueryManager()
 
     manager.load_csv(
-        BASE_DIR / "data" / "raw" / "planejado.csv",
+        DATA_RAW_DIR / "planejado.csv",
         "planejado",
     )
 
     manager.load_csv(
-        BASE_DIR / "data" / "processed" / "media_performance.csv",
+        DATA_PROCESSED_DIR / "media_performance.csv",
         "media_performance",
     )
 

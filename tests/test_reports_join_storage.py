@@ -1,12 +1,14 @@
 import csv
 
-from src.reports.reports_storage import (
-    save_transactions_products
-)
+from src.reports import reports_storage
 
 
 def test_save_transactions_products(tmp_path, monkeypatch):
-    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(
+        reports_storage,
+        "DATA_PROCESSED_DIR",
+        tmp_path / "data" / "processed"
+    )
 
     data = [
         {
@@ -22,11 +24,13 @@ def test_save_transactions_products(tmp_path, monkeypatch):
         }
     ]
 
-    result = save_transactions_products(data)
+    result = reports_storage.save_transactions_products(data)
 
     output_file = (
         tmp_path /
-        "data/processed/transactions_products.csv"
+        "data" /
+        "processed" /
+        "transactions_products.csv"
     )
 
     assert output_file.exists()

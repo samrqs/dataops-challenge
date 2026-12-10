@@ -1,5 +1,3 @@
-from pathlib import Path
-
 from src.clients.auth_client import get_access_token
 from src.reports.reports_generate import generate_report
 from src.reports.reports_check import check_report
@@ -7,6 +5,8 @@ from src.reports.reports_get_data import get_report_data
 from src.reports.reports_storage import save_media_performance, save_transactions_products
 from src.reports.reports_transform import merge_transactions_products
 from src.reports.reports_bigquery import main as run_bigquery_pipeline
+
+from src.config import DATA_PROCESSED_DIR
 
 def main():
 
@@ -21,19 +21,11 @@ def main():
 
     print(f"Process ID: {process_id}")
 
-    Path("data/processed").mkdir(parents=True, exist_ok=True)
+    DATA_PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
 
-    with open("data/processed/process_id.txt", "w") as file:
-        file.write(str(process_id))
+    process_id_path = DATA_PROCESSED_DIR / "process_id.txt"
 
-    # Check report
-    status = check_report(
-        access_token=access_token,
-        process_id=process_id
-    )
-
-    if not status["ready"]:
-        raise RuntimeError("Relatório ainda não está disponível.")
+    process_id_path.write_text(str(process_id), encoding="utf-8")
 
     # Get media_performance
     media_data = get_report_data(

@@ -7,7 +7,7 @@ def check_report(
     access_token: str,
     process_id: str,
     interval: int = 10,
-    max_attempts: int = 30
+    max_attempts: int = 40
 ) -> dict:
 
     api_url = os.getenv("API_URL")

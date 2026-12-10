@@ -23,7 +23,9 @@ dataops-challenge/
 │   ├── raw/
 │   │   └── planejado.csv
 │   └── processed/
+│       ├── media_performance.csv
 │       ├── planejado_realizado.csv
+│       ├── transactions_products.csv
 │       └── process_id.txt
 │
 ├── sql/

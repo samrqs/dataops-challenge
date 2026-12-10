@@ -1,15 +1,35 @@
 import pandas as pd
+
+from pathlib import Path
 from google.cloud import bigquery
 
 
 PROJECT_ID = "dataops-challenge-2026"
 DATASET_ID = "dataops_challenge"
 
+BASE_DIR = Path(__file__).resolve().parents[2]
+SQL_DIR = BASE_DIR / "sql"
+
 
 class BigQueryManager:
+
     def __init__(self):
         self.client = bigquery.Client(project=PROJECT_ID)
         self.dataset_ref = f"{PROJECT_ID}.{DATASET_ID}"
+
+    def load_sql(self, filename: str) -> str:
+        """Lê uma query SQL e substitui a referência do dataset."""
+
+        sql_path = SQL_DIR / filename
+
+        if not sql_path.exists():
+            raise FileNotFoundError(
+                f"Arquivo SQL não encontrado: {sql_path}"
+            )
+
+        query = sql_path.read_text(encoding="utf-8")
+
+        return query.format(dataset_ref=self.dataset_ref)
 
     def load_csv(self, file_path, table_name):
         """Carrega um CSV local para uma tabela do BigQuery."""
@@ -38,174 +58,45 @@ class BigQueryManager:
 
         return table_id
 
-    
     def create_campaign_view(self):
-        """Separa campaign_name em suas dimensões."""
+        """Cria a view com a taxonomia das campanhas."""
 
-        query = f"""
-            CREATE OR REPLACE VIEW
-            `{self.dataset_ref}.vw_media_performance` AS
-
-            SELECT
-                PARSE_DATE('%Y-%m-%d', CAST(date AS STRING)) AS data,
-                campaign_name,
-
-                SPLIT(campaign_name, '_')[SAFE_OFFSET(0)] AS origem,
-                SPLIT(campaign_name, '_')[SAFE_OFFSET(1)] AS formato,
-                SPLIT(campaign_name, '_')[SAFE_OFFSET(2)] AS objetivo,
-                SPLIT(campaign_name, '_')[SAFE_OFFSET(3)] AS audiencia,
-                SPLIT(campaign_name, '_')[SAFE_OFFSET(4)] AS regiao,
-
-                clicks,
-                impressions,
-                cost
-
-            FROM `{self.dataset_ref}.media_performance`
-        """
+        query = self.load_sql("01_split_taxonomia.sql")
 
         self.client.query(query).result()
 
         print("View vw_media_performance criada com sucesso.")
-    
-    
+
     def create_planned_daily_view(self):
-        """Expande o planejamento em uma linha por dia."""
+        """Cria a view com o planejamento expandido por dia."""
 
-        query = f"""
-            CREATE OR REPLACE VIEW
-            `{self.dataset_ref}.vw_planejado_diario` AS
-
-            WITH planejamento AS (
-                SELECT
-                    origem,
-                    formato,
-                    objetivo,
-
-                    PARSE_DATE(
-                        '%Y-%m-%d',
-                        periodo_inicio
-                    ) AS periodo_inicio,
-
-                    PARSE_DATE(
-                        '%Y-%m-%d',
-                        periodo_fim
-                    ) AS periodo_fim,
-
-                    clicks_planejado,
-                    receita_planejado
-
-                FROM `{self.dataset_ref}.planejado`
-            ),
-
-            planejamento_com_dias AS (
-                SELECT
-                    *,
-                    DATE_DIFF(
-                        periodo_fim,
-                        periodo_inicio,
-                        DAY
-                    ) + 1 AS dias_periodo
-
-                FROM planejamento
-            )
-
-            SELECT
-                origem,
-                formato,
-                objetivo,
-                data,
-
-                SAFE_DIVIDE(
-                    clicks_planejado,
-                    dias_periodo
-                ) AS clicks_planejado,
-
-                SAFE_DIVIDE(
-                    receita_planejado,
-                    dias_periodo
-                ) AS receita_planejado
-
-            FROM planejamento_com_dias
-
-            CROSS JOIN UNNEST(
-                GENERATE_DATE_ARRAY(
-                    periodo_inicio,
-                    periodo_fim
-                )
-            ) AS data
-        """
+        query = self.load_sql("02_planejado_diario.sql")
 
         self.client.query(query).result()
 
         print("View vw_planejado_diario criada com sucesso.")
 
-
     def create_consolidated_view(self):
-        """Consolida planejado e realizado por dimensão e data."""
+        """Cria a view consolidada de planejado e realizado."""
 
-        query = f"""
-            CREATE OR REPLACE VIEW
-            `{self.dataset_ref}.vw_planejado_realizado` AS
-
-            WITH realizado AS (
-                SELECT
-                    origem,
-                    formato,
-                    objetivo,
-                    data,
-
-                    SUM(clicks) AS clicks_realizado,
-                    SUM(impressions) AS impressions_realizadas,
-                    SUM(cost) AS custo_realizado
-
-                FROM `{self.dataset_ref}.vw_media_performance`
-
-                GROUP BY
-                    origem,
-                    formato,
-                    objetivo,
-                    data
-            )
-
-            SELECT
-                COALESCE(p.origem, r.origem) AS origem,
-                COALESCE(p.formato, r.formato) AS formato,
-                COALESCE(p.objetivo, r.objetivo) AS objetivo,
-                COALESCE(p.data, r.data) AS data,
-
-                p.clicks_planejado,
-                p.receita_planejado,
-
-                r.clicks_realizado,
-                r.impressions_realizadas,
-                r.custo_realizado
-
-            FROM `{self.dataset_ref}.vw_planejado_diario` p
-
-            FULL OUTER JOIN realizado r
-                ON p.origem = r.origem
-                AND p.formato = r.formato
-                AND p.objetivo = r.objetivo
-                AND p.data = r.data
-        """
+        query = self.load_sql("03_planejado_realizado.sql")
 
         self.client.query(query).result()
 
         print("View vw_planejado_realizado criada com sucesso.")
 
-
     def export_consolidated_csv(self):
-        """Exporta a visão consolidada para CSV local."""
+        """Exporta a view consolidada para CSV local."""
 
-        query = f"""
-            SELECT *
-            FROM `{self.dataset_ref}.vw_planejado_realizado`
-            ORDER BY data, origem, formato, objetivo
-        """
+        query = self.load_sql("04_export_consolidado.sql")
 
         dataframe = self.client.query(query).to_dataframe()
 
-        output_path = "data/processed/planejado_realizado.csv"
+        output_path = (
+            BASE_DIR / "data" / "processed" / "planejado_realizado.csv"
+        )
+
+        output_path.parent.mkdir(parents=True, exist_ok=True)
 
         dataframe.to_csv(
             output_path,
@@ -216,16 +107,18 @@ class BigQueryManager:
         print(f"Arquivo exportado: {output_path}")
         print(f"Total de registros: {len(dataframe)}")
 
+
 def main():
+
     manager = BigQueryManager()
 
     manager.load_csv(
-        "data/raw/planejado.csv",
+        BASE_DIR / "data" / "raw" / "planejado.csv",
         "planejado",
     )
 
     manager.load_csv(
-        "data/processed/media_performance.csv",
+        BASE_DIR / "data" / "processed" / "media_performance.csv",
         "media_performance",
     )
 
@@ -233,6 +126,7 @@ def main():
     manager.create_planned_daily_view()
     manager.create_consolidated_view()
     manager.export_consolidated_csv()
+
 
 if __name__ == "__main__":
     main()

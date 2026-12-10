@@ -6,6 +6,7 @@ from src.reports.reports_check import check_report
 from src.reports.reports_get_data import get_report_data
 from src.reports.reports_storage import save_media_performance, save_transactions_products
 from src.reports.reports_transform import merge_transactions_products
+from src.reports.reports_bigquery import main as run_bigquery_pipeline
 
 def main():
 
@@ -65,6 +66,10 @@ def main():
     file_path = save_transactions_products(merged_data)
 
     print(f"Dados consolidados salvos em: {file_path}")
+
+    print("\nIniciando processamento no BigQuery...")
+    run_bigquery_pipeline()
+    print("\nPipeline completo!")
 
 
 if __name__ == "__main__":

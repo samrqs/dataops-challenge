@@ -17,12 +17,20 @@ dataops_challenge/
 ├── src/
 │   ├── clients/
 │   │   ├── __init__.py
+│   │   ├── api_client.py
 │   │   └── auth_client.py
+│   |
+|   ├── reports/
+|   |   ├── __init__.py
+|   |   ├── reports_check.py
+|   |   └── reports_generate.py
 │   ├── __init__.py
 │   └── main.py
-│
+|
 ├── tests/
-│   └── test_auth_client.py
+|   ├── test_auth_client.py
+|   ├── test_reports_check.py
+│   └── test_reports_generate.py
 │
 ├── .env
 ├── .gitignore
@@ -106,6 +114,28 @@ O processo:
 A implementação está localizada em:
 
 `src/reports/reports_generate.py`
+
+## Verificação do processamento
+
+Após solicitar a geração do relatório, a API retorna um identificador único (`process_id), utilizado para acompanhar o processamento.
+
+A verificação é realizada por meio do endpoint `check_report, enviando o identificador do processo e o token de autenticação.
+
+O processo de verificação:
+
+1. Envio do `process_id` e `access_token` para consultar o processamento.
+2. Recebimento dos dados de status:
+    - `created_at`: data e horário de criação do relatório.
+    - `ready`: indicador que informa se o relatório está pronto para extração.
+3. Caso `ready` seja false, o sistema aguarda o intervalo configurado e realiza uma nova consulta.
+4. Caso `ready` seja true, o processamento é considerado concluído e o pipeline pode avançar para a extração dos dados.
+5. Caso o limite de tentativas seja atingido, uma exceção `TimeoutError` é lançada.
+
+A implementação possui intervalo padrão de 10 segundos entre consultas e limite de 30 tentativas, evitando consultas indefinidas à API.
+
+A implementação está localizada em:
+
+`src/reports/reports_check.py`
 
 ## Testes
 

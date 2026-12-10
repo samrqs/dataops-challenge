@@ -91,6 +91,22 @@ A implementação está localizada em:
 
 `src/clients/auth_client.py`
 
+## Geração de relatórios
+
+A geração de relatórios é realizada por meio de uma requisição
+ao endpoint `generate_report`.
+
+O processo:
+
+1. Obtém o token OAuth 2.0.
+2. Envia o período desejado para geração.
+3. Recebe o identificador `process_id`.
+4. Utiliza esse identificador nas próximas etapas do pipeline.
+
+A implementação está localizada em:
+
+`src/reports/reports_generate.py`
+
 ## Testes
 
 Os testes automatizados são implementados com Pytest.

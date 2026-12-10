@@ -25,7 +25,8 @@ dataops_challenge/
 |   |   ├── reports_check.py
 |   |   ├── reports_generate.py
 |   |   ├── reports_get_data.py
-|   |   └── reports_storage.py
+|   |   ├── reports_storage.py
+|   |   └── reports_transform.py
 │   ├── __init__.py
 │   └── main.py
 |
@@ -34,8 +35,9 @@ dataops_challenge/
 |   ├── test_reports_check.py
 |   ├── test_reports_generate.py
 |   ├── test_reports_get_data.py
-│   └── test_reports_storage.py
-│
+│   ├── test_reports_storage.py
+|   ├── test_reports_transform.py
+|   └── test_reports_join_storage.py
 ├── .env
 ├── .gitignore
 ├── requirements.txt
@@ -174,14 +176,76 @@ A implementação está localizada em:
 
 `src/reports/reports_get_data.py`
 
-## Testes
+## Armazenamento dos relatórios
 
-Os testes automatizados utilizam Pytest e mocks para simular as respostas da API, validando os três formatos de retorno e os parâmetros enviados nas requisições.
+Após a extração, os dados são armazenados de acordo com sua finalidade:
 
-Para executar:
+- `media_performance`: armazenado em formato CSV na camada de dados processados.
+- `transactions` e `products`: utilizados na etapa de transformação e cruzamento dos dados.
 
-```bash
-python -m pytest tests/ -v
+### Estrutura de armazenamento
+
+```text
+data/
+└── processed/
+    └── media_performance.csv
 ```
 
-**Observação:** os dados são inicialmente preservados em seu formato original, permitindo sua posterior transformação e armazenamento em uma camada de dados tratados.
+A implementação está localizada em:
+
+`src/reports/reports_storage.py`
+
+O diretório de destino é criado automaticamente caso não exista. Os arquivos são armazenados em UTF-8 e sobrescritos a cada execução.
+
+## Transformação e cruzamento dos dados
+
+Os relatórios `transactions` e `products` são relacionados por meio do campo `transaction_id`.
+
+A transformação consolida as informações das transações e dos respectivos produtos em uma estrutura tabular.
+
+### Colunas do resultado
+
+| Coluna | Descrição |
+|---|---|
+| `transaction_id` | Identificador da transação |
+| `date` | Data da transação |
+| `user_city` | Cidade do usuário |
+| `user_state` | Estado do usuário |
+| `SKU` | Código do produto |
+| `description` | Descrição do produto |
+| `color` | Cor do produto |
+| `product_price` | Preço do produto |
+| `quantity` | Quantidade adquirida |
+
+Quando uma transação possui múltiplos produtos, cada produto é representado em uma linha, mantendo as informações correspondentes à transação.
+
+### Armazenamento do resultado
+
+O resultado consolidado é salvo em formato CSV:
+
+`data/processed/transactions_products.csv`
+
+### Implementação
+
+- `src/reports/reports_transform.py`: responsável pelo cruzamento e organização dos dados.
+- `src/reports/reports_storage.py`: responsável pelo armazenamento dos arquivos.
+
+## Testes
+
+Os testes automatizados utilizam Pytest e mocks para validar as funcionalidades do projeto sem depender de chamadas reais à API.
+
+São contemplados testes de:
+
+- Autenticação OAuth 2.0.
+- Geração de relatórios.
+- Verificação do processamento.
+- Extração dos dados.
+- Armazenamento dos relatórios em CSV.
+- Transformação e cruzamento dos relatórios `transactions` e `products`.
+- Validação dos arquivos gerados.
+
+Para executar todos os testes:
+
+```bash
+python -m pytest -v
+```

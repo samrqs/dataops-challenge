@@ -2,7 +2,8 @@ from src.clients.auth_client import get_access_token
 from src.reports.reports_generate import generate_report
 from src.reports.reports_check import check_report
 from src.reports.reports_get_data import get_report_data
-from src.reports.reports_storage import save_media_performance
+from src.reports.reports_storage import save_media_performance, save_transactions_products
+from src.reports.reports_transform import merge_transactions_products
 
 def main():
 
@@ -34,8 +35,31 @@ def main():
         process_id=process_id,
         report_type="media_performance"
     )
-    
+
     save_media_performance(media_data)
+
+    # Get transactions and products 
+    transactions_data = get_report_data(
+        access_token,
+        process_id,
+        "transactions"
+    )
+
+    products_data = get_report_data(
+        access_token,
+        process_id,
+        "products"
+    )
+
+    # Cross the data 
+    merged_data = merge_transactions_products(
+        transactions_data,
+        products_data
+    )
+
+    file_path = save_transactions_products(merged_data)
+
+    print(f"Dados consolidados salvos em: {file_path}")
 
 
 if __name__ == "__main__":

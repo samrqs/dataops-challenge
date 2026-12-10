@@ -22,10 +22,7 @@ dataops-challenge/
 ├── data/
 │   ├── raw/
 │   │   └── planejado.csv
-│   │
 │   └── processed/
-│       ├── media_performance.csv
-│       ├── transactions_products.csv
 │       ├── planejado_realizado.csv
 │       └── process_id.txt
 │
@@ -39,7 +36,6 @@ dataops-challenge/
 │   ├── clients/
 │   │   ├── __init__.py
 │   │   └── auth_client.py
-│   │
 │   ├── reports/
 │   │   ├── __init__.py
 │   │   ├── reports_bigquery.py
@@ -48,8 +44,8 @@ dataops-challenge/
 │   │   ├── reports_get_data.py
 │   │   ├── reports_storage.py
 │   │   └── reports_transform.py
-│   │
 │   ├── __init__.py
+│   ├── config.py
 │   └── main.py
 │
 ├── tests/
@@ -57,11 +53,53 @@ dataops-challenge/
 │   ├── test_reports_check.py
 │   ├── test_reports_generate.py
 │   ├── test_reports_get_data.py
+│   ├── test_reports_join_storage.py
 │   ├── test_reports_storage.py
-│   ├── test_reports_transform.py
-│   └── test_reports_join_storage.py
+│   └── test_reports_transform.py
 │
-├── .env
+├── .gitignore
+├── pytest.ini
+├── requirements.txt
+└── README.mddataops-challenge/
+│
+├── data/
+│   ├── raw/
+│   │   └── planejado.csv
+│   └── processed/
+│       ├── planejado_realizado.csv
+│       └── process_id.txt
+│
+├── sql/
+│   ├── 01_split_taxonomia.sql
+│   ├── 02_planejado_diario.sql
+│   ├── 03_planejado_realizado.sql
+│   └── 04_export_consolidado.sql
+│
+├── src/
+│   ├── clients/
+│   │   ├── __init__.py
+│   │   └── auth_client.py
+│   ├── reports/
+│   │   ├── __init__.py
+│   │   ├── reports_bigquery.py
+│   │   ├── reports_check.py
+│   │   ├── reports_generate.py
+│   │   ├── reports_get_data.py
+│   │   ├── reports_storage.py
+│   │   └── reports_transform.py
+│   ├── __init__.py
+│   ├── config.py
+│   └── main.py
+│
+├── tests/
+│   ├── test_auth_client.py
+│   ├── test_reports_check.py
+│   ├── test_reports_generate.py
+│   ├── test_reports_get_data.py
+│   ├── test_reports_join_storage.py
+│   ├── test_reports_storage.py
+│   └── test_reports_transform.py
+│
 ├── .gitignore
 ├── pytest.ini
 ├── requirements.txt

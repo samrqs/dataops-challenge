@@ -27,6 +27,15 @@ def main():
 
     process_id_path.write_text(str(process_id), encoding="utf-8")
 
+    # Check report
+    status = check_report(
+        access_token=access_token,
+        process_id=process_id
+    )
+
+    if not status["ready"]:
+        raise RuntimeError("Relatório ainda não está disponível.")
+
     # Get media_performance
     media_data = get_report_data(
         access_token=access_token,

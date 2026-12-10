@@ -230,3 +230,4 @@ data/processed/*
 !data/raw/planejado.csv
 !data/processed/planejado_realizado.csv
 !data/processed/process_id.txt
+!data/processed/transactions_products.csv

@@ -1,3 +1,4 @@
+
 from unittest.mock import patch, Mock
 
 from src.reports.reports_generate import generate_report
@@ -13,6 +14,7 @@ def test_generate_report(mock_getenv, mock_post):
     mock_response.json.return_value = {
         "process_id": "process_123"
     }
+    mock_response.raise_for_status.return_value = None
 
     mock_post.return_value = mock_response
 
@@ -33,7 +35,9 @@ def test_generate_report(mock_getenv, mock_post):
         "period": {
             "start": "2026-11-10",
             "end": "2026-12-10"
-        }
+        },
+        "access_token": "fake_token"
     }
 
     assert kwargs["headers"]["Authorization"] == "Bearer fake_token"
+    assert kwargs["headers"]["Content-Type"] == "application/json"

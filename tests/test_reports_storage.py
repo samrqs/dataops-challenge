@@ -1,4 +1,4 @@
-import json
+import csv
 
 from src.reports.reports_storage import save_media_performance
 
@@ -20,12 +20,21 @@ def test_save_media_performance(tmp_path, monkeypatch):
 
     result = save_media_performance(data)
 
-    output_file = tmp_path / "data/raw/media_performance.json"
+    output_file = tmp_path / "data/processed/media_performance.csv"
 
     assert output_file.exists()
-    assert result == str(output_file)
+    assert result == str(output_file.resolve())
 
-    with output_file.open(encoding="utf-8") as file:
-        saved_data = json.load(file)
+    with output_file.open(
+        encoding="utf-8",
+        newline=""
+    ) as file:
+        saved_data = list(csv.DictReader(file))
 
-    assert saved_data == data
+    assert len(saved_data) == 1
+    assert saved_data[0]["date"] == "2026-12-10"
+    assert saved_data[0]["platform"] == "Platform A"
+    assert saved_data[0]["campaign_name"] == "Campaign A"
+    assert saved_data[0]["clicks"] == "100"
+    assert saved_data[0]["impressions"] == "1000"
+    assert saved_data[0]["cost"] == "50.00"

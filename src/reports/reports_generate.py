@@ -18,7 +18,8 @@ def generate_report(
         "period": {
             "start": data_inicial,
             "end": data_final
-        }
+        },
+        "access_token": access_token
     }
 
     headers = {

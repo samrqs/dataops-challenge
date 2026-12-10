@@ -78,27 +78,3 @@ def get_report_data(
         )
 
     return result
-
-
-def get_all_reports_data(
-    access_token: str,
-    process_id: str
-) -> dict:
-
-    reports_data = {}
-
-    for report_type in REPORT_TYPES:
-
-        print(f"Recuperando relatório: {report_type}")
-
-        data = get_report_data(
-            access_token=access_token,
-            process_id=process_id,
-            report_type=report_type
-        )
-
-        reports_data[report_type] = data
-
-        print(f"Relatório {report_type} recuperado!")
-
-    return reports_data

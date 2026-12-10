@@ -1,326 +1,326 @@
 transaction_id,date,user_city,user_state,SKU,description,color,product_price,quantity
-f3150ccc-cf59-430d-9607-ee9a11eb8e15,30/10/2026,Rio de Janeiro,RJ,SKU-5079,Calça Jeans Slim,Azul,50.30,1
-f3150ccc-cf59-430d-9607-ee9a11eb8e15,30/10/2026,Rio de Janeiro,RJ,SKU-3287,Camiseta Premium,Branco,156.66,4
-f3150ccc-cf59-430d-9607-ee9a11eb8e15,30/10/2026,Rio de Janeiro,RJ,SKU-9319,Camiseta Premium,Azul,180.58,2
-df90721a-527d-4711-ab3b-b8fb0b135227,23/10/2026,São Paulo,SP,SKU-7870,Calça Jeans Slim,Branco,179.19,3
-f9a79973-619b-4484-90fe-153f304c0e0c,21/10/2026,Rio de Janeiro,RJ,SKU-8970,Camiseta Premium,Branco,113.83,1
-f9a79973-619b-4484-90fe-153f304c0e0c,21/10/2026,Rio de Janeiro,RJ,SKU-5657,Calça Jeans Slim,Azul,221.75,3
-79808992-debe-4634-b376-d1af92b42dd8,31/10/2026,Rio de Janeiro,RJ,SKU-6212,Camiseta Premium,Preto,148.03,2
-79808992-debe-4634-b376-d1af92b42dd8,31/10/2026,Rio de Janeiro,RJ,SKU-9373,Tênis Esportivo,Cinza,244.71,2
-79808992-debe-4634-b376-d1af92b42dd8,31/10/2026,Rio de Janeiro,RJ,SKU-7885,Boné Aba Curva,Cinza,132.42,4
-c70e06df-e03d-4091-910b-d2c80977e579,01/11/2026,Curitiba,PR,SKU-9147,Boné Aba Curva,Cinza,220.19,4
-c70e06df-e03d-4091-910b-d2c80977e579,01/11/2026,Curitiba,PR,SKU-9611,Calça Jeans Slim,Preto,79.60,2
-79d2495c-54a3-4961-97ee-7e48377f5188,29/11/2026,São Paulo,SP,SKU-1790,Calça Jeans Slim,Cinza,79.18,2
-79d2495c-54a3-4961-97ee-7e48377f5188,29/11/2026,São Paulo,SP,SKU-3051,Calça Jeans Slim,Preto,220.17,5
-20437406-78a3-4cb9-ac5d-4c767454020e,31/10/2026,Rio de Janeiro,RJ,SKU-8225,Camiseta Premium,Preto,207.01,4
-20437406-78a3-4cb9-ac5d-4c767454020e,31/10/2026,Rio de Janeiro,RJ,SKU-4304,Calça Jeans Slim,Azul,141.41,1
-20437406-78a3-4cb9-ac5d-4c767454020e,31/10/2026,Rio de Janeiro,RJ,SKU-4146,Calça Jeans Slim,Branco,60.70,2
-a0a77bea-c637-444f-9468-211098e64b8a,25/10/2026,Salvador,BA,SKU-8807,Calça Jeans Slim,Preto,86.19,4
-a0a77bea-c637-444f-9468-211098e64b8a,25/10/2026,Salvador,BA,SKU-7703,Camiseta Premium,Azul,225.69,2
-a0a77bea-c637-444f-9468-211098e64b8a,25/10/2026,Salvador,BA,SKU-7274,Tênis Esportivo,Azul,220.65,5
-b4ce6e39-0a8b-4704-a395-e5085934074c,19/10/2026,São Paulo,SP,SKU-7666,Boné Aba Curva,Preto,164.22,1
-b4ce6e39-0a8b-4704-a395-e5085934074c,19/10/2026,São Paulo,SP,SKU-7621,Camiseta Premium,Azul,239.83,5
-f4bda0f4-650d-4d23-be28-67ed17dcb337,13/10/2026,Belo Horizonte,MG,SKU-7788,Camiseta Premium,Cinza,128.34,5
-f4bda0f4-650d-4d23-be28-67ed17dcb337,13/10/2026,Belo Horizonte,MG,SKU-3669,Camiseta Premium,Cinza,174.33,3
-50288b28-1d83-4ef1-841b-5ddf6ff40166,06/11/2026,Curitiba,PR,SKU-3325,Boné Aba Curva,Preto,158.87,1
-50288b28-1d83-4ef1-841b-5ddf6ff40166,06/11/2026,Curitiba,PR,SKU-3135,Tênis Esportivo,Cinza,243.09,4
-03ae1aa3-ea52-438a-926d-da08f8866e1e,16/11/2026,Curitiba,PR,SKU-4264,Boné Aba Curva,Azul,213.19,3
-03ae1aa3-ea52-438a-926d-da08f8866e1e,16/11/2026,Curitiba,PR,SKU-8851,Tênis Esportivo,Cinza,287.96,3
-b39ac251-575d-414f-bd8b-a16f2e6d6165,07/11/2026,Belo Horizonte,MG,SKU-5727,Tênis Esportivo,Cinza,236.47,4
-b39ac251-575d-414f-bd8b-a16f2e6d6165,07/11/2026,Belo Horizonte,MG,SKU-5904,Tênis Esportivo,Cinza,192.11,1
-cf1b209d-7f0c-43ff-8ed3-0cea1f20ac58,19/11/2026,Curitiba,PR,SKU-9353,Boné Aba Curva,Branco,128.48,3
-fcc886f2-9a82-475a-b50c-ad8d9e43f66f,09/11/2026,São Paulo,SP,SKU-4972,Boné Aba Curva,Cinza,71.21,3
-feea94c7-89cb-4e08-8d9d-dfa3651d8075,30/11/2026,Belo Horizonte,MG,SKU-8867,Camiseta Premium,Cinza,277.06,3
-feea94c7-89cb-4e08-8d9d-dfa3651d8075,30/11/2026,Belo Horizonte,MG,SKU-8318,Calça Jeans Slim,Azul,220.08,3
-feea94c7-89cb-4e08-8d9d-dfa3651d8075,30/11/2026,Belo Horizonte,MG,SKU-2133,Tênis Esportivo,Cinza,81.19,4
-5d2c780e-96a2-4beb-bf7f-0ff7db57adf1,04/11/2026,Curitiba,PR,SKU-1368,Camiseta Premium,Branco,109.55,3
-5d2c780e-96a2-4beb-bf7f-0ff7db57adf1,04/11/2026,Curitiba,PR,SKU-5327,Boné Aba Curva,Cinza,111.12,3
-5d2c780e-96a2-4beb-bf7f-0ff7db57adf1,04/11/2026,Curitiba,PR,SKU-8279,Boné Aba Curva,Branco,251.06,4
-0c196279-8a9d-43b4-a0db-497e2b778206,21/11/2026,Curitiba,PR,SKU-8361,Tênis Esportivo,Azul,96.10,2
-0c196279-8a9d-43b4-a0db-497e2b778206,21/11/2026,Curitiba,PR,SKU-7775,Tênis Esportivo,Cinza,270.63,2
-f0882641-6e1a-4c93-be5f-7d56bf098b96,29/11/2026,Salvador,BA,SKU-1704,Calça Jeans Slim,Azul,175.38,1
-51793c7b-41e7-4c76-85e6-6f5f950ab297,29/11/2026,Rio de Janeiro,RJ,SKU-3432,Boné Aba Curva,Cinza,254.01,1
-51793c7b-41e7-4c76-85e6-6f5f950ab297,29/11/2026,Rio de Janeiro,RJ,SKU-1486,Camiseta Premium,Azul,100.58,5
-51793c7b-41e7-4c76-85e6-6f5f950ab297,29/11/2026,Rio de Janeiro,RJ,SKU-2440,Calça Jeans Slim,Preto,186.02,3
-9c50a257-541a-40ad-a5e2-d61478d1f41c,23/11/2026,Curitiba,PR,SKU-4672,Calça Jeans Slim,Preto,88.14,2
-9c50a257-541a-40ad-a5e2-d61478d1f41c,23/11/2026,Curitiba,PR,SKU-4104,Calça Jeans Slim,Azul,264.99,3
-9c50a257-541a-40ad-a5e2-d61478d1f41c,23/11/2026,Curitiba,PR,SKU-3971,Boné Aba Curva,Azul,151.15,4
-9baa2ecf-eaf3-4178-97e0-0abd0cc55083,27/10/2026,Rio de Janeiro,RJ,SKU-1339,Tênis Esportivo,Cinza,175.76,1
-9baa2ecf-eaf3-4178-97e0-0abd0cc55083,27/10/2026,Rio de Janeiro,RJ,SKU-4828,Boné Aba Curva,Branco,157.32,1
-09774e3f-5148-48cd-9fc0-559c0240e436,08/11/2026,Rio de Janeiro,RJ,SKU-3434,Boné Aba Curva,Branco,294.80,4
-d8c4a95e-3213-465b-8635-ff8c28b409ea,30/11/2026,São Paulo,SP,SKU-6751,Tênis Esportivo,Azul,169.79,4
-d8c4a95e-3213-465b-8635-ff8c28b409ea,30/11/2026,São Paulo,SP,SKU-7462,Boné Aba Curva,Branco,151.28,2
-d8c4a95e-3213-465b-8635-ff8c28b409ea,30/11/2026,São Paulo,SP,SKU-8570,Calça Jeans Slim,Cinza,120.66,3
-a257d9ed-04f4-4d3a-8e92-b114b1f1f03a,18/11/2026,Salvador,BA,SKU-3336,Calça Jeans Slim,Cinza,69.10,3
-11c5995d-5a71-4e16-ada4-46d3a5813df4,27/10/2026,Curitiba,PR,SKU-1786,Camiseta Premium,Azul,186.70,3
-11c5995d-5a71-4e16-ada4-46d3a5813df4,27/10/2026,Curitiba,PR,SKU-3810,Tênis Esportivo,Preto,158.20,5
-91616f21-79da-43f4-a491-9de541abdadf,06/12/2026,Curitiba,PR,SKU-8025,Camiseta Premium,Branco,159.00,1
-91616f21-79da-43f4-a491-9de541abdadf,06/12/2026,Curitiba,PR,SKU-9050,Calça Jeans Slim,Branco,106.91,4
-913f5ca6-365c-419d-8321-8f14e511b757,29/10/2026,Salvador,BA,SKU-9511,Calça Jeans Slim,Branco,62.55,3
-913f5ca6-365c-419d-8321-8f14e511b757,29/10/2026,Salvador,BA,SKU-9059,Camiseta Premium,Azul,159.05,1
-913f5ca6-365c-419d-8321-8f14e511b757,29/10/2026,Salvador,BA,SKU-4771,Tênis Esportivo,Cinza,289.81,5
-02917c54-0812-42d8-9a41-1645d6accbd2,13/10/2026,Salvador,BA,SKU-8340,Tênis Esportivo,Preto,100.00,1
-d98bc9f3-4577-4500-92fd-6af7c785a6f9,04/11/2026,Salvador,BA,SKU-8682,Boné Aba Curva,Branco,183.32,4
-bf75a339-69f4-4de2-b2fd-30514458cd39,30/11/2026,Curitiba,PR,SKU-3016,Tênis Esportivo,Branco,263.15,3
-bf75a339-69f4-4de2-b2fd-30514458cd39,30/11/2026,Curitiba,PR,SKU-2352,Camiseta Premium,Azul,68.16,5
-cfc80512-acb9-4e6b-bd27-e33c8473bd06,11/11/2026,Curitiba,PR,SKU-8041,Tênis Esportivo,Azul,226.53,2
-68904c8d-8690-460e-827c-f55d26c69b20,18/10/2026,Salvador,BA,SKU-3933,Camiseta Premium,Azul,197.27,5
-d425e690-b8ea-4e3b-93cf-c5ce77ef49b4,21/11/2026,São Paulo,SP,SKU-4531,Calça Jeans Slim,Cinza,125.73,3
-d425e690-b8ea-4e3b-93cf-c5ce77ef49b4,21/11/2026,São Paulo,SP,SKU-9051,Tênis Esportivo,Preto,243.90,3
-d425e690-b8ea-4e3b-93cf-c5ce77ef49b4,21/11/2026,São Paulo,SP,SKU-6589,Camiseta Premium,Branco,261.22,2
-d91e7844-6e90-4da6-bc73-06265ea734db,09/12/2026,Rio de Janeiro,RJ,SKU-4369,Calça Jeans Slim,Cinza,191.56,3
-882d9079-f2aa-4b34-b296-649ec8f87a47,03/12/2026,Curitiba,PR,SKU-3025,Camiseta Premium,Azul,54.34,2
-882d9079-f2aa-4b34-b296-649ec8f87a47,03/12/2026,Curitiba,PR,SKU-5293,Tênis Esportivo,Branco,286.74,4
-b2b58ae5-8ef0-4f15-a36f-a02cca9c2ca1,27/11/2026,Curitiba,PR,SKU-1344,Calça Jeans Slim,Preto,224.52,5
-b2b58ae5-8ef0-4f15-a36f-a02cca9c2ca1,27/11/2026,Curitiba,PR,SKU-8285,Boné Aba Curva,Branco,75.71,5
-b2b58ae5-8ef0-4f15-a36f-a02cca9c2ca1,27/11/2026,Curitiba,PR,SKU-9250,Boné Aba Curva,Azul,211.85,5
-9e769d29-1f53-4217-a4dc-101fb1089ba1,21/11/2026,Rio de Janeiro,RJ,SKU-7696,Tênis Esportivo,Branco,171.55,2
-ac4b8598-33d1-45f2-9a2f-616cc096abb9,30/10/2026,São Paulo,SP,SKU-4593,Tênis Esportivo,Preto,67.57,3
-6271edc6-dc58-4467-bf87-efaee7a3786b,18/11/2026,Curitiba,PR,SKU-8231,Camiseta Premium,Cinza,218.27,2
-8a5e3708-7c0a-4158-bb6a-38c603aa4976,31/10/2026,Curitiba,PR,SKU-5892,Camiseta Premium,Branco,224.51,4
-8a5e3708-7c0a-4158-bb6a-38c603aa4976,31/10/2026,Curitiba,PR,SKU-2559,Tênis Esportivo,Preto,222.16,1
-8a5e3708-7c0a-4158-bb6a-38c603aa4976,31/10/2026,Curitiba,PR,SKU-9932,Camiseta Premium,Azul,63.37,2
-93f9fcf8-153c-44be-8b5a-c590415b2509,13/10/2026,Belo Horizonte,MG,SKU-1520,Tênis Esportivo,Preto,294.82,2
-adfc0e7a-4312-45d9-99a6-b71605fb1d2c,22/11/2026,São Paulo,SP,SKU-7716,Camiseta Premium,Branco,257.87,4
-56616231-b00b-45d8-9c02-6eb05161e02c,14/11/2026,Rio de Janeiro,RJ,SKU-8992,Calça Jeans Slim,Cinza,213.05,2
-56616231-b00b-45d8-9c02-6eb05161e02c,14/11/2026,Rio de Janeiro,RJ,SKU-8512,Calça Jeans Slim,Azul,288.79,2
-56616231-b00b-45d8-9c02-6eb05161e02c,14/11/2026,Rio de Janeiro,RJ,SKU-1318,Tênis Esportivo,Azul,172.39,4
-45eb1949-5e88-4445-ae07-1727a894a1f2,07/11/2026,São Paulo,SP,SKU-2365,Calça Jeans Slim,Branco,96.41,5
-45eb1949-5e88-4445-ae07-1727a894a1f2,07/11/2026,São Paulo,SP,SKU-5132,Calça Jeans Slim,Branco,81.93,3
-1f01e498-ec1e-4bec-803d-faa1a2076248,15/10/2026,Rio de Janeiro,RJ,SKU-2106,Boné Aba Curva,Branco,72.75,5
-1f01e498-ec1e-4bec-803d-faa1a2076248,15/10/2026,Rio de Janeiro,RJ,SKU-5229,Boné Aba Curva,Cinza,100.01,5
-993ad8c3-08f7-4233-8bf4-9e17fd63fd98,18/11/2026,Salvador,BA,SKU-9084,Boné Aba Curva,Preto,204.01,3
-993ad8c3-08f7-4233-8bf4-9e17fd63fd98,18/11/2026,Salvador,BA,SKU-9059,Camiseta Premium,Branco,184.81,3
-aa4c95eb-ed04-4ae0-8ddb-ad4c14fc0066,02/11/2026,Rio de Janeiro,RJ,SKU-1986,Boné Aba Curva,Azul,127.92,3
-aa4c95eb-ed04-4ae0-8ddb-ad4c14fc0066,02/11/2026,Rio de Janeiro,RJ,SKU-9552,Boné Aba Curva,Azul,261.02,5
-aa4c95eb-ed04-4ae0-8ddb-ad4c14fc0066,02/11/2026,Rio de Janeiro,RJ,SKU-8744,Tênis Esportivo,Branco,289.71,4
-067a8610-77f0-47f3-abee-f8601bb3f1e4,22/10/2026,Curitiba,PR,SKU-6944,Camiseta Premium,Azul,264.06,2
-57a86606-48a8-443f-9c0f-cb1d67e805a1,31/10/2026,Curitiba,PR,SKU-2983,Camiseta Premium,Azul,124.96,4
-57a86606-48a8-443f-9c0f-cb1d67e805a1,31/10/2026,Curitiba,PR,SKU-3586,Boné Aba Curva,Azul,286.49,4
-57a86606-48a8-443f-9c0f-cb1d67e805a1,31/10/2026,Curitiba,PR,SKU-1953,Camiseta Premium,Branco,195.95,5
-67c537f7-a9d6-4248-8fae-675a2f4e492e,15/10/2026,Belo Horizonte,MG,SKU-7470,Tênis Esportivo,Preto,115.01,2
-67c537f7-a9d6-4248-8fae-675a2f4e492e,15/10/2026,Belo Horizonte,MG,SKU-5400,Calça Jeans Slim,Branco,215.49,1
-a3ea6afa-5197-4a06-b973-23970fd27c08,21/10/2026,Salvador,BA,SKU-3049,Camiseta Premium,Preto,233.96,1
-a3ea6afa-5197-4a06-b973-23970fd27c08,21/10/2026,Salvador,BA,SKU-8020,Calça Jeans Slim,Preto,103.79,1
-a3ea6afa-5197-4a06-b973-23970fd27c08,21/10/2026,Salvador,BA,SKU-5437,Boné Aba Curva,Branco,160.71,1
-8efa4f72-67b4-4b2b-ab71-c97825b5ccb2,28/11/2026,Salvador,BA,SKU-9341,Camiseta Premium,Preto,211.61,1
-53915d37-85bd-4a40-8ad8-ad4154866871,17/10/2026,Belo Horizonte,MG,SKU-8593,Calça Jeans Slim,Branco,211.06,2
-53915d37-85bd-4a40-8ad8-ad4154866871,17/10/2026,Belo Horizonte,MG,SKU-7625,Tênis Esportivo,Preto,292.95,2
-6f147d21-7c0c-41f1-8b1a-0e241949616b,27/11/2026,Belo Horizonte,MG,SKU-1233,Camiseta Premium,Preto,173.01,4
-1f7310f1-d05c-480c-a399-68fd27f50c66,31/10/2026,Rio de Janeiro,RJ,SKU-7285,Boné Aba Curva,Branco,276.94,1
-1f7310f1-d05c-480c-a399-68fd27f50c66,31/10/2026,Rio de Janeiro,RJ,SKU-8489,Calça Jeans Slim,Preto,56.32,1
-1f7310f1-d05c-480c-a399-68fd27f50c66,31/10/2026,Rio de Janeiro,RJ,SKU-7847,Boné Aba Curva,Azul,164.98,2
-8c0b87e8-0a51-4669-877a-d39c575aa193,31/10/2026,Belo Horizonte,MG,SKU-1895,Calça Jeans Slim,Azul,60.96,3
-a6dec6ee-8fbf-4dfd-9588-8290b6bd8d2e,13/11/2026,Rio de Janeiro,RJ,SKU-8333,Camiseta Premium,Branco,52.92,5
-1aad5c41-8db9-484b-ab03-de591adcdf94,04/11/2026,São Paulo,SP,SKU-3437,Camiseta Premium,Branco,141.88,3
-1aad5c41-8db9-484b-ab03-de591adcdf94,04/11/2026,São Paulo,SP,SKU-2340,Camiseta Premium,Azul,248.10,1
-2819ef23-d075-401a-aea3-af5237d88164,24/10/2026,Belo Horizonte,MG,SKU-4156,Calça Jeans Slim,Azul,248.96,2
-2819ef23-d075-401a-aea3-af5237d88164,24/10/2026,Belo Horizonte,MG,SKU-3347,Tênis Esportivo,Azul,297.95,4
-2819ef23-d075-401a-aea3-af5237d88164,24/10/2026,Belo Horizonte,MG,SKU-2525,Calça Jeans Slim,Azul,69.38,4
-613b9be1-754e-41c8-926a-a481f1732111,28/11/2026,Curitiba,PR,SKU-1564,Camiseta Premium,Branco,232.95,3
-19c65920-09dd-4122-a8a4-e9052ce72793,18/11/2026,Curitiba,PR,SKU-5661,Camiseta Premium,Cinza,113.58,4
-01d0a698-eb9a-4d0e-8fca-25ddc05013d7,18/11/2026,Belo Horizonte,MG,SKU-4321,Camiseta Premium,Branco,234.56,2
-d6ac76cc-b30f-4cf3-87ec-f687a7d9c199,14/11/2026,Rio de Janeiro,RJ,SKU-5307,Boné Aba Curva,Cinza,199.55,5
-d6ac76cc-b30f-4cf3-87ec-f687a7d9c199,14/11/2026,Rio de Janeiro,RJ,SKU-8499,Boné Aba Curva,Azul,58.12,1
-d6ac76cc-b30f-4cf3-87ec-f687a7d9c199,14/11/2026,Rio de Janeiro,RJ,SKU-9639,Camiseta Premium,Preto,222.77,4
-c35bf50d-d966-4d33-9b2c-ac60f07d855a,18/10/2026,Salvador,BA,SKU-2419,Boné Aba Curva,Cinza,78.01,1
-1897bf56-b4ba-49cc-b222-131671a2e0c7,04/12/2026,Salvador,BA,SKU-2223,Tênis Esportivo,Branco,54.35,4
-1897bf56-b4ba-49cc-b222-131671a2e0c7,04/12/2026,Salvador,BA,SKU-2305,Boné Aba Curva,Preto,227.53,3
-a3dcd305-7d44-49ac-bef4-6cda86113865,05/12/2026,Rio de Janeiro,RJ,SKU-1188,Boné Aba Curva,Preto,247.36,2
-7ce2aa4b-cab6-4e2a-954d-64823f4a2c0b,17/11/2026,Rio de Janeiro,RJ,SKU-9929,Calça Jeans Slim,Azul,111.49,4
-7ce2aa4b-cab6-4e2a-954d-64823f4a2c0b,17/11/2026,Rio de Janeiro,RJ,SKU-8848,Tênis Esportivo,Azul,281.29,4
-7ce2aa4b-cab6-4e2a-954d-64823f4a2c0b,17/11/2026,Rio de Janeiro,RJ,SKU-8974,Boné Aba Curva,Cinza,112.20,3
-eed095c1-2737-467a-af5c-b8522db1b275,05/12/2026,São Paulo,SP,SKU-4900,Boné Aba Curva,Cinza,200.96,5
-eed095c1-2737-467a-af5c-b8522db1b275,05/12/2026,São Paulo,SP,SKU-7046,Boné Aba Curva,Preto,135.16,2
-5db2a989-3729-450a-8837-5275e3c8a523,16/10/2026,Curitiba,PR,SKU-2927,Calça Jeans Slim,Preto,87.39,5
-a9594697-247c-4e9d-88c4-660c4ec9af4e,20/11/2026,São Paulo,SP,SKU-6647,Boné Aba Curva,Branco,147.62,1
-a9594697-247c-4e9d-88c4-660c4ec9af4e,20/11/2026,São Paulo,SP,SKU-6611,Boné Aba Curva,Cinza,75.61,4
-a9594697-247c-4e9d-88c4-660c4ec9af4e,20/11/2026,São Paulo,SP,SKU-4979,Tênis Esportivo,Cinza,57.97,4
-18d22b70-9981-4498-902e-735f231a62ea,06/11/2026,Belo Horizonte,MG,SKU-2253,Tênis Esportivo,Azul,225.53,4
-1a80bd24-25bd-4fb9-88ce-5e58e84259f3,15/10/2026,Curitiba,PR,SKU-9842,Camiseta Premium,Preto,54.73,2
-34387320-0b03-4410-9db9-55bd04773cc4,30/11/2026,Salvador,BA,SKU-1272,Camiseta Premium,Preto,165.64,5
-34387320-0b03-4410-9db9-55bd04773cc4,30/11/2026,Salvador,BA,SKU-6145,Tênis Esportivo,Branco,118.22,1
-9ae63c64-12e2-4ec0-8588-b2ad4638c22f,21/10/2026,Rio de Janeiro,RJ,SKU-2335,Boné Aba Curva,Cinza,274.70,1
-b2da653d-b9cf-4267-a235-ae4a1287ba10,13/10/2026,Belo Horizonte,MG,SKU-8655,Boné Aba Curva,Cinza,224.41,4
-b2da653d-b9cf-4267-a235-ae4a1287ba10,13/10/2026,Belo Horizonte,MG,SKU-7782,Tênis Esportivo,Azul,216.43,4
-64c8b3e9-3e0a-469b-ba03-e75276924452,12/11/2026,Salvador,BA,SKU-5149,Boné Aba Curva,Azul,248.01,3
-64c8b3e9-3e0a-469b-ba03-e75276924452,12/11/2026,Salvador,BA,SKU-5541,Camiseta Premium,Branco,102.91,5
-64c8b3e9-3e0a-469b-ba03-e75276924452,12/11/2026,Salvador,BA,SKU-5208,Boné Aba Curva,Cinza,293.52,1
-df63a6ba-9180-478f-a278-dfaca4c5a4fc,04/12/2026,Belo Horizonte,MG,SKU-9476,Calça Jeans Slim,Cinza,142.31,3
-df63a6ba-9180-478f-a278-dfaca4c5a4fc,04/12/2026,Belo Horizonte,MG,SKU-6005,Boné Aba Curva,Preto,84.79,3
-29b21fa4-01cd-4bf9-90b2-06735b97fa3f,14/11/2026,São Paulo,SP,SKU-8582,Tênis Esportivo,Azul,156.23,1
-2c447976-25bd-489a-be09-fbafed13b9da,14/10/2026,Rio de Janeiro,RJ,SKU-3651,Camiseta Premium,Cinza,266.82,1
-2c447976-25bd-489a-be09-fbafed13b9da,14/10/2026,Rio de Janeiro,RJ,SKU-5766,Camiseta Premium,Branco,280.80,3
-2c447976-25bd-489a-be09-fbafed13b9da,14/10/2026,Rio de Janeiro,RJ,SKU-6045,Tênis Esportivo,Azul,72.81,1
-2a69531e-1d24-45fa-98b1-6cdb3c68b8fb,15/11/2026,Curitiba,PR,SKU-2885,Boné Aba Curva,Cinza,140.47,5
-2a69531e-1d24-45fa-98b1-6cdb3c68b8fb,15/11/2026,Curitiba,PR,SKU-5644,Tênis Esportivo,Azul,180.85,3
-6f1a2d34-9aaf-4642-8a91-6d5947ea687a,04/11/2026,Rio de Janeiro,RJ,SKU-4361,Tênis Esportivo,Preto,82.90,3
-6f1a2d34-9aaf-4642-8a91-6d5947ea687a,04/11/2026,Rio de Janeiro,RJ,SKU-7127,Boné Aba Curva,Azul,278.33,5
-e0567b73-0cde-4146-8ff6-010d00c14150,25/11/2026,Belo Horizonte,MG,SKU-4375,Calça Jeans Slim,Cinza,145.52,2
-1de5d0af-4ff1-43ef-906d-06d006c29d92,06/11/2026,Rio de Janeiro,RJ,SKU-9037,Tênis Esportivo,Azul,131.01,1
-1de5d0af-4ff1-43ef-906d-06d006c29d92,06/11/2026,Rio de Janeiro,RJ,SKU-7995,Boné Aba Curva,Cinza,219.52,5
-da0730e4-6872-4b29-a9a5-0af379fcae6e,15/10/2026,Salvador,BA,SKU-9782,Calça Jeans Slim,Azul,87.81,3
-7d682ad4-6ff4-40de-b827-1c30a5fa097e,08/11/2026,Salvador,BA,SKU-5917,Tênis Esportivo,Azul,286.79,2
-7d682ad4-6ff4-40de-b827-1c30a5fa097e,08/11/2026,Salvador,BA,SKU-5992,Calça Jeans Slim,Preto,159.29,4
-a58bb6c4-35cf-4472-b0e9-a1f4d902aacd,04/12/2026,São Paulo,SP,SKU-4258,Camiseta Premium,Branco,233.33,5
-36b573ac-77cf-4195-8f86-9ab9f9179946,15/10/2026,São Paulo,SP,SKU-2682,Calça Jeans Slim,Branco,253.19,5
-be919ff9-c696-4a88-ba58-030d51a7f277,01/11/2026,Curitiba,PR,SKU-6540,Calça Jeans Slim,Cinza,250.85,3
-49cbd5a2-a54d-4e12-8fc0-830588ad8166,30/11/2026,Belo Horizonte,MG,SKU-9001,Boné Aba Curva,Preto,136.14,3
-49cbd5a2-a54d-4e12-8fc0-830588ad8166,30/11/2026,Belo Horizonte,MG,SKU-4750,Calça Jeans Slim,Preto,141.05,2
-49cbd5a2-a54d-4e12-8fc0-830588ad8166,30/11/2026,Belo Horizonte,MG,SKU-5877,Camiseta Premium,Cinza,57.78,2
-ffa702a3-34fb-4a96-aca4-55d80aa3e3ca,03/12/2026,Curitiba,PR,SKU-5857,Tênis Esportivo,Branco,237.43,4
-552546e4-97e2-4248-b95f-1525a47d6f86,24/11/2026,Belo Horizonte,MG,SKU-1369,Calça Jeans Slim,Preto,187.02,2
-552546e4-97e2-4248-b95f-1525a47d6f86,24/11/2026,Belo Horizonte,MG,SKU-9248,Calça Jeans Slim,Branco,211.01,1
-d60750d2-e6be-43ac-91ed-8e04b1801a5a,30/11/2026,Rio de Janeiro,RJ,SKU-6857,Camiseta Premium,Cinza,89.90,3
-d60750d2-e6be-43ac-91ed-8e04b1801a5a,30/11/2026,Rio de Janeiro,RJ,SKU-7788,Tênis Esportivo,Cinza,254.97,2
-c3301e2b-9afc-4837-9723-e2d2d73d87b3,28/10/2026,Curitiba,PR,SKU-4683,Boné Aba Curva,Branco,276.35,4
-c3301e2b-9afc-4837-9723-e2d2d73d87b3,28/10/2026,Curitiba,PR,SKU-3681,Calça Jeans Slim,Cinza,274.07,4
-63860ca0-3ba3-4854-8a06-2bf053c7f362,09/12/2026,Rio de Janeiro,RJ,SKU-1100,Boné Aba Curva,Preto,265.24,1
-38e27628-faa6-469f-bf3b-d94c405107fc,17/11/2026,Curitiba,PR,SKU-5037,Boné Aba Curva,Cinza,282.93,3
-38e27628-faa6-469f-bf3b-d94c405107fc,17/11/2026,Curitiba,PR,SKU-2946,Calça Jeans Slim,Preto,140.01,2
-a406bea9-c8a4-4faf-bd2b-19816afcaba2,12/10/2026,Curitiba,PR,SKU-3364,Tênis Esportivo,Azul,50.21,1
-2bd99948-dc0c-4d29-a779-65b2fe582629,18/10/2026,São Paulo,SP,SKU-2163,Tênis Esportivo,Branco,76.16,5
-2bd99948-dc0c-4d29-a779-65b2fe582629,18/10/2026,São Paulo,SP,SKU-3281,Tênis Esportivo,Azul,252.71,3
-a340a868-9a65-4b58-9e87-cb45dfb7301f,20/10/2026,Rio de Janeiro,RJ,SKU-9586,Tênis Esportivo,Cinza,228.05,2
-5506edcd-247e-41bf-aa07-925c17dd525d,03/12/2026,Curitiba,PR,SKU-7686,Camiseta Premium,Azul,105.87,3
-5506edcd-247e-41bf-aa07-925c17dd525d,03/12/2026,Curitiba,PR,SKU-5840,Camiseta Premium,Preto,162.74,2
-5506edcd-247e-41bf-aa07-925c17dd525d,03/12/2026,Curitiba,PR,SKU-1899,Calça Jeans Slim,Cinza,106.22,5
-85ceb1ab-25ca-4e0e-8552-176e6d82f534,20/10/2026,Belo Horizonte,MG,SKU-4169,Boné Aba Curva,Cinza,216.98,3
-85ceb1ab-25ca-4e0e-8552-176e6d82f534,20/10/2026,Belo Horizonte,MG,SKU-6683,Calça Jeans Slim,Preto,189.36,3
-85ceb1ab-25ca-4e0e-8552-176e6d82f534,20/10/2026,Belo Horizonte,MG,SKU-6104,Boné Aba Curva,Cinza,206.36,3
-ac808b0e-9ee6-4e49-a279-0b46d7bfef03,27/10/2026,Belo Horizonte,MG,SKU-3192,Camiseta Premium,Branco,153.11,5
-ac808b0e-9ee6-4e49-a279-0b46d7bfef03,27/10/2026,Belo Horizonte,MG,SKU-8042,Calça Jeans Slim,Preto,291.73,3
-ac808b0e-9ee6-4e49-a279-0b46d7bfef03,27/10/2026,Belo Horizonte,MG,SKU-2053,Calça Jeans Slim,Azul,96.77,4
-7f54792c-7d7c-4a17-b243-fd55e5a31c5d,06/11/2026,Curitiba,PR,SKU-3818,Camiseta Premium,Preto,239.63,2
-7f54792c-7d7c-4a17-b243-fd55e5a31c5d,06/11/2026,Curitiba,PR,SKU-6671,Tênis Esportivo,Cinza,218.25,4
-fc47638a-9994-43c5-b7e4-f62b7c09ebff,12/11/2026,Curitiba,PR,SKU-4698,Tênis Esportivo,Preto,276.16,3
-fc47638a-9994-43c5-b7e4-f62b7c09ebff,12/11/2026,Curitiba,PR,SKU-5974,Boné Aba Curva,Preto,202.69,3
-fc47638a-9994-43c5-b7e4-f62b7c09ebff,12/11/2026,Curitiba,PR,SKU-6802,Tênis Esportivo,Preto,92.93,2
-bc1b1a5c-fcb5-41ba-a170-c26ad25f24e6,02/11/2026,Curitiba,PR,SKU-3090,Tênis Esportivo,Cinza,198.34,2
-36affb9d-e853-4bef-a82f-e9d15cf967d6,09/12/2026,Curitiba,PR,SKU-7450,Tênis Esportivo,Cinza,92.48,3
-a3771e36-71a0-420d-895a-8030a4a4c6fe,10/11/2026,Belo Horizonte,MG,SKU-6425,Calça Jeans Slim,Azul,214.97,3
-a3771e36-71a0-420d-895a-8030a4a4c6fe,10/11/2026,Belo Horizonte,MG,SKU-7267,Camiseta Premium,Azul,93.19,4
-a3771e36-71a0-420d-895a-8030a4a4c6fe,10/11/2026,Belo Horizonte,MG,SKU-6108,Boné Aba Curva,Cinza,263.82,4
-fc7b8b32-b49a-4b94-b01e-9555567bda75,27/11/2026,Curitiba,PR,SKU-7198,Tênis Esportivo,Cinza,181.47,2
-566f6c7b-70c2-4cc9-94d6-5b466170287a,15/10/2026,São Paulo,SP,SKU-8609,Camiseta Premium,Cinza,83.53,4
-566f6c7b-70c2-4cc9-94d6-5b466170287a,15/10/2026,São Paulo,SP,SKU-7525,Boné Aba Curva,Cinza,266.98,5
-566f6c7b-70c2-4cc9-94d6-5b466170287a,15/10/2026,São Paulo,SP,SKU-7927,Tênis Esportivo,Cinza,290.83,4
-10bf0a2e-deca-46c1-8de7-52934bcbaa53,01/12/2026,Curitiba,PR,SKU-3130,Boné Aba Curva,Preto,135.90,4
-774c5fe5-8ca8-4c71-89f5-c639a0a6fa9e,11/11/2026,São Paulo,SP,SKU-7121,Tênis Esportivo,Preto,295.19,2
-ae8acd78-8179-4b4c-b7b9-97e8e8713f20,19/10/2026,Curitiba,PR,SKU-4674,Calça Jeans Slim,Cinza,211.25,1
-ae8acd78-8179-4b4c-b7b9-97e8e8713f20,19/10/2026,Curitiba,PR,SKU-2142,Calça Jeans Slim,Cinza,152.21,2
-ae8acd78-8179-4b4c-b7b9-97e8e8713f20,19/10/2026,Curitiba,PR,SKU-2461,Boné Aba Curva,Azul,133.63,3
-c1c82d09-35a0-4684-a3de-b0467afc986c,01/12/2026,Curitiba,PR,SKU-8021,Tênis Esportivo,Branco,209.02,1
-c1c82d09-35a0-4684-a3de-b0467afc986c,01/12/2026,Curitiba,PR,SKU-2220,Tênis Esportivo,Azul,179.23,1
-c1c82d09-35a0-4684-a3de-b0467afc986c,01/12/2026,Curitiba,PR,SKU-4016,Calça Jeans Slim,Branco,102.41,3
-01c06284-7023-4b17-a534-e2c4f802a491,15/10/2026,Rio de Janeiro,RJ,SKU-7801,Camiseta Premium,Branco,256.78,1
-01c06284-7023-4b17-a534-e2c4f802a491,15/10/2026,Rio de Janeiro,RJ,SKU-7744,Calça Jeans Slim,Branco,144.14,5
-6c5c0a0b-ee88-494c-8cbc-c4e3146e4ef3,01/11/2026,Curitiba,PR,SKU-9058,Tênis Esportivo,Preto,283.56,1
-6c5c0a0b-ee88-494c-8cbc-c4e3146e4ef3,01/11/2026,Curitiba,PR,SKU-8506,Camiseta Premium,Branco,270.80,1
-ccd8e3bc-28d2-40c2-a207-87e8854e1c51,15/11/2026,Belo Horizonte,MG,SKU-6749,Camiseta Premium,Branco,276.02,5
-ccd8e3bc-28d2-40c2-a207-87e8854e1c51,15/11/2026,Belo Horizonte,MG,SKU-3831,Calça Jeans Slim,Azul,257.14,4
-ccd8e3bc-28d2-40c2-a207-87e8854e1c51,15/11/2026,Belo Horizonte,MG,SKU-2154,Tênis Esportivo,Cinza,222.36,2
-720ce142-e20a-4c03-95e5-c55e17e76a8b,27/11/2026,Salvador,BA,SKU-9292,Camiseta Premium,Azul,280.42,1
-330e37ef-8623-4595-84fb-0157f15334b7,14/11/2026,São Paulo,SP,SKU-6652,Tênis Esportivo,Branco,155.44,3
-330e37ef-8623-4595-84fb-0157f15334b7,14/11/2026,São Paulo,SP,SKU-5041,Calça Jeans Slim,Preto,212.21,3
-330e37ef-8623-4595-84fb-0157f15334b7,14/11/2026,São Paulo,SP,SKU-4086,Boné Aba Curva,Branco,92.12,1
-0ddeb3ad-9a05-4e16-9561-3072a48dfa14,23/10/2026,Rio de Janeiro,RJ,SKU-7011,Calça Jeans Slim,Preto,156.99,5
-0ddeb3ad-9a05-4e16-9561-3072a48dfa14,23/10/2026,Rio de Janeiro,RJ,SKU-9285,Boné Aba Curva,Cinza,292.61,1
-0ddeb3ad-9a05-4e16-9561-3072a48dfa14,23/10/2026,Rio de Janeiro,RJ,SKU-2325,Tênis Esportivo,Preto,284.12,5
-81ca9e08-4b29-4a01-ad7f-9624e3be748c,07/12/2026,Salvador,BA,SKU-4340,Boné Aba Curva,Preto,223.94,3
-22705fae-b220-487c-92b1-04e2cbbfba46,16/10/2026,Salvador,BA,SKU-2743,Tênis Esportivo,Branco,120.79,4
-22705fae-b220-487c-92b1-04e2cbbfba46,16/10/2026,Salvador,BA,SKU-8740,Camiseta Premium,Cinza,200.85,1
-22705fae-b220-487c-92b1-04e2cbbfba46,16/10/2026,Salvador,BA,SKU-8729,Camiseta Premium,Azul,257.27,4
-5c66a050-0b2a-4bc9-a579-b3cef70b3811,22/11/2026,Salvador,BA,SKU-3953,Tênis Esportivo,Preto,210.94,2
-5c66a050-0b2a-4bc9-a579-b3cef70b3811,22/11/2026,Salvador,BA,SKU-6705,Calça Jeans Slim,Branco,70.96,5
-ee2e8293-3e14-4025-a131-d6b9b47bdad1,26/10/2026,Belo Horizonte,MG,SKU-7037,Camiseta Premium,Cinza,60.63,1
-ee2e8293-3e14-4025-a131-d6b9b47bdad1,26/10/2026,Belo Horizonte,MG,SKU-2009,Camiseta Premium,Cinza,107.57,3
-3014c2c0-2248-4f0e-b4cf-8763c733cf15,25/11/2026,Belo Horizonte,MG,SKU-6953,Camiseta Premium,Branco,299.21,4
-99a4a6e6-2138-425d-8323-501666651447,18/11/2026,São Paulo,SP,SKU-6311,Calça Jeans Slim,Azul,126.53,4
-91441dd3-4ef3-4c1d-b573-8db624e73879,21/11/2026,Curitiba,PR,SKU-9298,Camiseta Premium,Preto,74.86,3
-e3b5cc45-4715-499f-b874-c61c89223bef,02/11/2026,Rio de Janeiro,RJ,SKU-1732,Calça Jeans Slim,Branco,175.70,4
-d68e3625-9c66-4779-bd4f-fbaa01813a42,02/11/2026,Salvador,BA,SKU-9344,Calça Jeans Slim,Cinza,250.94,1
-e097f561-2c5b-4c52-9c2c-a9b5ecc0b96a,27/11/2026,São Paulo,SP,SKU-9984,Calça Jeans Slim,Azul,215.10,3
-e097f561-2c5b-4c52-9c2c-a9b5ecc0b96a,27/11/2026,São Paulo,SP,SKU-4902,Camiseta Premium,Preto,138.79,5
-29e3f315-48fc-49cd-8be6-895142ef308c,23/10/2026,Salvador,BA,SKU-8662,Calça Jeans Slim,Preto,118.35,1
-29e3f315-48fc-49cd-8be6-895142ef308c,23/10/2026,Salvador,BA,SKU-4707,Boné Aba Curva,Preto,50.15,5
-55d6076f-6029-407f-b5c2-fadfdd9c11ef,07/11/2026,São Paulo,SP,SKU-7077,Boné Aba Curva,Preto,118.57,3
-d500f76f-6775-48e9-812b-9c696eb923b2,18/11/2026,Belo Horizonte,MG,SKU-1164,Tênis Esportivo,Azul,126.05,3
-4bfd0ca9-c624-47b4-90f3-b94eb648f038,06/12/2026,Salvador,BA,SKU-2745,Tênis Esportivo,Branco,104.23,4
-5bb92ad8-339c-4600-9f59-182a4539de45,14/10/2026,Curitiba,PR,SKU-4549,Calça Jeans Slim,Azul,170.96,4
-860a69c2-cd15-49dc-875c-a597cc1594f1,15/11/2026,São Paulo,SP,SKU-3254,Tênis Esportivo,Preto,186.13,5
-860a69c2-cd15-49dc-875c-a597cc1594f1,15/11/2026,São Paulo,SP,SKU-3017,Camiseta Premium,Azul,209.26,5
-881883b2-578e-402c-bd82-0b8933b6b2cf,18/11/2026,Curitiba,PR,SKU-6189,Camiseta Premium,Azul,183.32,5
-5317a973-415e-4507-93b9-b4fa12d2a1ed,10/12/2026,Curitiba,PR,SKU-9863,Calça Jeans Slim,Azul,264.08,3
-e70b446a-7486-465b-84e0-a9368eb1b2c0,02/12/2026,Rio de Janeiro,RJ,SKU-3433,Calça Jeans Slim,Cinza,259.54,2
-75dc7731-ea4e-445f-a6de-083ab0d85892,07/12/2026,Belo Horizonte,MG,SKU-4629,Calça Jeans Slim,Cinza,110.64,5
-75dc7731-ea4e-445f-a6de-083ab0d85892,07/12/2026,Belo Horizonte,MG,SKU-7495,Boné Aba Curva,Preto,286.07,2
-75dc7731-ea4e-445f-a6de-083ab0d85892,07/12/2026,Belo Horizonte,MG,SKU-3878,Boné Aba Curva,Cinza,214.25,5
-b0d9c454-05a1-48cc-a1d3-0b3ae73a882f,31/10/2026,Rio de Janeiro,RJ,SKU-4973,Calça Jeans Slim,Preto,180.80,3
-c202a093-12c2-40d6-9000-9c439ea436af,29/10/2026,Salvador,BA,SKU-5367,Boné Aba Curva,Preto,283.71,5
-c202a093-12c2-40d6-9000-9c439ea436af,29/10/2026,Salvador,BA,SKU-8840,Boné Aba Curva,Preto,258.08,2
-c202a093-12c2-40d6-9000-9c439ea436af,29/10/2026,Salvador,BA,SKU-5602,Camiseta Premium,Azul,287.67,5
-7eac5499-7163-4c19-a7fe-390f18b7b150,23/11/2026,Curitiba,PR,SKU-4232,Calça Jeans Slim,Branco,111.92,1
-7eac5499-7163-4c19-a7fe-390f18b7b150,23/11/2026,Curitiba,PR,SKU-6386,Calça Jeans Slim,Azul,212.36,5
-7eac5499-7163-4c19-a7fe-390f18b7b150,23/11/2026,Curitiba,PR,SKU-6083,Boné Aba Curva,Branco,96.03,3
-00e57823-cf39-468e-ab46-fc30ef173521,04/11/2026,Belo Horizonte,MG,SKU-7656,Camiseta Premium,Azul,119.08,3
-00e57823-cf39-468e-ab46-fc30ef173521,04/11/2026,Belo Horizonte,MG,SKU-4979,Camiseta Premium,Preto,155.76,2
-94c6909f-fbfb-4fbd-9675-e621d3861d53,09/12/2026,Salvador,BA,SKU-9112,Camiseta Premium,Azul,262.85,4
-94c6909f-fbfb-4fbd-9675-e621d3861d53,09/12/2026,Salvador,BA,SKU-4707,Boné Aba Curva,Azul,197.52,1
-2f783629-8948-4b7a-ad00-00ef7299e509,25/11/2026,Salvador,BA,SKU-2447,Tênis Esportivo,Azul,285.01,2
-2f783629-8948-4b7a-ad00-00ef7299e509,25/11/2026,Salvador,BA,SKU-9949,Tênis Esportivo,Preto,227.65,1
-a6c3493c-cdf9-42ff-83cd-33e5b296b583,11/11/2026,Belo Horizonte,MG,SKU-8353,Calça Jeans Slim,Cinza,80.18,5
-7241ee40-1e3e-4da9-a995-624674485b84,05/11/2026,Curitiba,PR,SKU-1950,Tênis Esportivo,Preto,114.82,2
-7241ee40-1e3e-4da9-a995-624674485b84,05/11/2026,Curitiba,PR,SKU-2544,Calça Jeans Slim,Cinza,263.53,2
-7241ee40-1e3e-4da9-a995-624674485b84,05/11/2026,Curitiba,PR,SKU-4953,Calça Jeans Slim,Branco,113.64,5
-882bb2de-e74d-45be-8574-b499f1a6d9c3,01/12/2026,Curitiba,PR,SKU-7951,Calça Jeans Slim,Cinza,291.28,1
-882bb2de-e74d-45be-8574-b499f1a6d9c3,01/12/2026,Curitiba,PR,SKU-2716,Camiseta Premium,Branco,73.97,5
-56061ff0-9351-4262-a816-72a5722fd2df,18/10/2026,Belo Horizonte,MG,SKU-1840,Tênis Esportivo,Preto,257.37,1
-56061ff0-9351-4262-a816-72a5722fd2df,18/10/2026,Belo Horizonte,MG,SKU-5670,Boné Aba Curva,Azul,64.45,3
-96accd76-ccb1-499e-a541-cff206a56da9,28/10/2026,Belo Horizonte,MG,SKU-6164,Tênis Esportivo,Cinza,243.90,4
-96accd76-ccb1-499e-a541-cff206a56da9,28/10/2026,Belo Horizonte,MG,SKU-3061,Camiseta Premium,Preto,99.48,4
-0bb41810-7c3d-4c99-9d80-8f94d5971099,16/11/2026,Curitiba,PR,SKU-1072,Boné Aba Curva,Azul,206.42,2
-7a8300c3-4993-4f85-b5e1-c5764e9c1621,13/11/2026,Curitiba,PR,SKU-7090,Calça Jeans Slim,Branco,213.39,1
-9c9d2133-24f7-4d4e-83b7-0b220a59d791,15/11/2026,Belo Horizonte,MG,SKU-4589,Boné Aba Curva,Preto,285.73,4
-9c9d2133-24f7-4d4e-83b7-0b220a59d791,15/11/2026,Belo Horizonte,MG,SKU-7343,Tênis Esportivo,Preto,69.73,3
-3ec9ca21-3198-4ae5-a8a4-91d3fe75fd1c,14/10/2026,Belo Horizonte,MG,SKU-6270,Boné Aba Curva,Preto,195.15,5
-3ec9ca21-3198-4ae5-a8a4-91d3fe75fd1c,14/10/2026,Belo Horizonte,MG,SKU-9835,Tênis Esportivo,Azul,191.75,5
-3ec9ca21-3198-4ae5-a8a4-91d3fe75fd1c,14/10/2026,Belo Horizonte,MG,SKU-2459,Boné Aba Curva,Cinza,263.11,5
-3a41cb6a-55ed-4d00-9593-0a06c7cd608d,15/10/2026,Rio de Janeiro,RJ,SKU-2380,Tênis Esportivo,Cinza,120.54,2
-3a41cb6a-55ed-4d00-9593-0a06c7cd608d,15/10/2026,Rio de Janeiro,RJ,SKU-4461,Boné Aba Curva,Branco,212.07,5
-3a41cb6a-55ed-4d00-9593-0a06c7cd608d,15/10/2026,Rio de Janeiro,RJ,SKU-5320,Tênis Esportivo,Preto,245.20,1
-31335091-e90d-424d-9e23-b2e081baacd4,21/10/2026,São Paulo,SP,SKU-8036,Boné Aba Curva,Preto,184.77,3
-31335091-e90d-424d-9e23-b2e081baacd4,21/10/2026,São Paulo,SP,SKU-8821,Boné Aba Curva,Cinza,98.77,5
-31335091-e90d-424d-9e23-b2e081baacd4,21/10/2026,São Paulo,SP,SKU-1182,Tênis Esportivo,Azul,200.95,4
-71ae0573-e034-46c2-b10e-01e841770122,03/11/2026,Belo Horizonte,MG,SKU-8254,Camiseta Premium,Branco,51.93,2
-7c61645e-a5eb-4605-8964-49b175653d23,24/10/2026,Belo Horizonte,MG,SKU-2511,Calça Jeans Slim,Preto,291.66,4
-7c61645e-a5eb-4605-8964-49b175653d23,24/10/2026,Belo Horizonte,MG,SKU-3482,Boné Aba Curva,Azul,105.33,4
-6ac64d56-49cd-43dd-8fd5-09c7ce7db251,02/11/2026,Curitiba,PR,SKU-9535,Tênis Esportivo,Cinza,272.88,3
-6ac64d56-49cd-43dd-8fd5-09c7ce7db251,02/11/2026,Curitiba,PR,SKU-3282,Camiseta Premium,Azul,283.93,4
-cd03fad4-2c06-42ad-9912-ce5229485a3b,29/10/2026,Curitiba,PR,SKU-2051,Camiseta Premium,Cinza,220.47,2
-cd03fad4-2c06-42ad-9912-ce5229485a3b,29/10/2026,Curitiba,PR,SKU-8969,Tênis Esportivo,Preto,135.76,1
-cd03fad4-2c06-42ad-9912-ce5229485a3b,29/10/2026,Curitiba,PR,SKU-6865,Calça Jeans Slim,Branco,51.58,4
-de84403d-4b10-4bf7-80ca-0baa2521129a,02/12/2026,Belo Horizonte,MG,SKU-3378,Boné Aba Curva,Branco,179.94,2
-79c4b6ca-14de-4253-a17c-c5f8f1d55de3,07/12/2026,Rio de Janeiro,RJ,SKU-7524,Tênis Esportivo,Preto,241.36,1
-ef59cceb-0c6f-4849-bd8f-938c2364de78,28/11/2026,Curitiba,PR,SKU-9930,Boné Aba Curva,Preto,157.35,3
-ef59cceb-0c6f-4849-bd8f-938c2364de78,28/11/2026,Curitiba,PR,SKU-3918,Camiseta Premium,Branco,83.20,3
-2e84b1ac-262c-4691-9154-c31a54ba00ff,05/11/2026,Rio de Janeiro,RJ,SKU-2988,Calça Jeans Slim,Cinza,259.70,5
-944f12b8-6313-4ebf-a0e5-2b8882abffde,21/10/2026,Curitiba,PR,SKU-7524,Calça Jeans Slim,Azul,196.18,4
-35740a03-d886-42ea-88ca-aaed0dc5e838,03/11/2026,Salvador,BA,SKU-4768,Camiseta Premium,Preto,229.52,3
-35740a03-d886-42ea-88ca-aaed0dc5e838,03/11/2026,Salvador,BA,SKU-1780,Tênis Esportivo,Cinza,241.05,3
-68a01759-5475-4c99-916a-6d9c398c49dc,17/11/2026,São Paulo,SP,SKU-7532,Camiseta Premium,Azul,221.45,1
-a46d22fa-1629-47f3-bd79-60d23f5f232f,18/10/2026,Curitiba,PR,SKU-8419,Boné Aba Curva,Branco,70.35,4
-a46d22fa-1629-47f3-bd79-60d23f5f232f,18/10/2026,Curitiba,PR,SKU-9345,Boné Aba Curva,Preto,200.84,5
-558a4db3-785a-485b-9efa-4274e284086e,05/12/2026,Curitiba,PR,SKU-3876,Camiseta Premium,Branco,206.71,1
-69b6f747-3814-488c-85f6-3a62afd85d0d,13/11/2026,Curitiba,PR,SKU-2914,Calça Jeans Slim,Cinza,272.37,1
-69b6f747-3814-488c-85f6-3a62afd85d0d,13/11/2026,Curitiba,PR,SKU-7059,Tênis Esportivo,Azul,267.79,4
-da95ef03-8725-44bc-a2b7-d57b67aca95a,04/11/2026,Salvador,BA,SKU-2925,Camiseta Premium,Cinza,271.01,4
-da95ef03-8725-44bc-a2b7-d57b67aca95a,04/11/2026,Salvador,BA,SKU-7123,Boné Aba Curva,Preto,208.32,4
-da95ef03-8725-44bc-a2b7-d57b67aca95a,04/11/2026,Salvador,BA,SKU-4800,Tênis Esportivo,Branco,112.56,4
-33e8b34f-81ba-440b-a839-c06b47337a82,05/11/2026,Rio de Janeiro,RJ,SKU-4273,Tênis Esportivo,Azul,237.73,2
-33e8b34f-81ba-440b-a839-c06b47337a82,05/11/2026,Rio de Janeiro,RJ,SKU-6084,Tênis Esportivo,Cinza,91.66,1
-33e8b34f-81ba-440b-a839-c06b47337a82,05/11/2026,Rio de Janeiro,RJ,SKU-6250,Calça Jeans Slim,Preto,213.17,4
-27997bbf-0bdf-4359-8d2a-47b51e9867a4,26/11/2026,Curitiba,PR,SKU-7944,Camiseta Premium,Preto,221.34,2
-beffabe7-a6ac-472d-9724-70c57f7f28a5,09/11/2026,Curitiba,PR,SKU-7019,Camiseta Premium,Cinza,204.18,1
-beffabe7-a6ac-472d-9724-70c57f7f28a5,09/11/2026,Curitiba,PR,SKU-4085,Camiseta Premium,Cinza,140.31,2
-beffabe7-a6ac-472d-9724-70c57f7f28a5,09/11/2026,Curitiba,PR,SKU-4468,Calça Jeans Slim,Preto,292.53,2
+2bb8f335-9423-42e6-90e4-f06d6b6edaa1,30/10/2026,Rio de Janeiro,RJ,SKU-5079,Calça Jeans Slim,Azul,50.30,1
+2bb8f335-9423-42e6-90e4-f06d6b6edaa1,30/10/2026,Rio de Janeiro,RJ,SKU-3287,Camiseta Premium,Branco,156.66,4
+2bb8f335-9423-42e6-90e4-f06d6b6edaa1,30/10/2026,Rio de Janeiro,RJ,SKU-9319,Camiseta Premium,Azul,180.58,2
+a48c84b5-01e5-45ef-b843-591ee0cd0578,23/10/2026,São Paulo,SP,SKU-7870,Calça Jeans Slim,Branco,179.19,3
+db77b4c7-ef5e-4fc5-accf-0d2e3c204338,21/10/2026,Rio de Janeiro,RJ,SKU-8970,Camiseta Premium,Branco,113.83,1
+db77b4c7-ef5e-4fc5-accf-0d2e3c204338,21/10/2026,Rio de Janeiro,RJ,SKU-5657,Calça Jeans Slim,Azul,221.75,3
+4a3a20ad-ae4b-4754-a6bd-dac6cbe1201f,31/10/2026,Rio de Janeiro,RJ,SKU-6212,Camiseta Premium,Preto,148.03,2
+4a3a20ad-ae4b-4754-a6bd-dac6cbe1201f,31/10/2026,Rio de Janeiro,RJ,SKU-9373,Tênis Esportivo,Cinza,244.71,2
+4a3a20ad-ae4b-4754-a6bd-dac6cbe1201f,31/10/2026,Rio de Janeiro,RJ,SKU-7885,Boné Aba Curva,Cinza,132.42,4
+5a9f504e-c0d6-4fb8-95dd-50e3dfe7988b,01/11/2026,Curitiba,PR,SKU-9147,Boné Aba Curva,Cinza,220.19,4
+5a9f504e-c0d6-4fb8-95dd-50e3dfe7988b,01/11/2026,Curitiba,PR,SKU-9611,Calça Jeans Slim,Preto,79.60,2
+dc62eed7-3540-4583-ac35-2475589feb89,29/11/2026,São Paulo,SP,SKU-1790,Calça Jeans Slim,Cinza,79.18,2
+dc62eed7-3540-4583-ac35-2475589feb89,29/11/2026,São Paulo,SP,SKU-3051,Calça Jeans Slim,Preto,220.17,5
+69f40695-1758-4385-8eac-36cf8f2fe40d,31/10/2026,Rio de Janeiro,RJ,SKU-8225,Camiseta Premium,Preto,207.01,4
+69f40695-1758-4385-8eac-36cf8f2fe40d,31/10/2026,Rio de Janeiro,RJ,SKU-4304,Calça Jeans Slim,Azul,141.41,1
+69f40695-1758-4385-8eac-36cf8f2fe40d,31/10/2026,Rio de Janeiro,RJ,SKU-4146,Calça Jeans Slim,Branco,60.70,2
+73dc0b7d-0d09-4555-8ac0-0f79dcd1f575,25/10/2026,Salvador,BA,SKU-8807,Calça Jeans Slim,Preto,86.19,4
+73dc0b7d-0d09-4555-8ac0-0f79dcd1f575,25/10/2026,Salvador,BA,SKU-7703,Camiseta Premium,Azul,225.69,2
+73dc0b7d-0d09-4555-8ac0-0f79dcd1f575,25/10/2026,Salvador,BA,SKU-7274,Tênis Esportivo,Azul,220.65,5
+c8babd93-bb04-4f68-9224-6bacb3547a4b,19/10/2026,São Paulo,SP,SKU-7666,Boné Aba Curva,Preto,164.22,1
+c8babd93-bb04-4f68-9224-6bacb3547a4b,19/10/2026,São Paulo,SP,SKU-7621,Camiseta Premium,Azul,239.83,5
+8ddde66d-d75b-40e6-bcb5-afb92abfdb6d,13/10/2026,Belo Horizonte,MG,SKU-7788,Camiseta Premium,Cinza,128.34,5
+8ddde66d-d75b-40e6-bcb5-afb92abfdb6d,13/10/2026,Belo Horizonte,MG,SKU-3669,Camiseta Premium,Cinza,174.33,3
+0df28e58-97af-4341-9db6-27ac9cc8eb61,06/11/2026,Curitiba,PR,SKU-3325,Boné Aba Curva,Preto,158.87,1
+0df28e58-97af-4341-9db6-27ac9cc8eb61,06/11/2026,Curitiba,PR,SKU-3135,Tênis Esportivo,Cinza,243.09,4
+055c2b2a-d128-4ad4-9c12-357de6846d10,16/11/2026,Curitiba,PR,SKU-4264,Boné Aba Curva,Azul,213.19,3
+055c2b2a-d128-4ad4-9c12-357de6846d10,16/11/2026,Curitiba,PR,SKU-8851,Tênis Esportivo,Cinza,287.96,3
+05984052-be50-4c82-b817-6ec12ef4e76c,07/11/2026,Belo Horizonte,MG,SKU-5727,Tênis Esportivo,Cinza,236.47,4
+05984052-be50-4c82-b817-6ec12ef4e76c,07/11/2026,Belo Horizonte,MG,SKU-5904,Tênis Esportivo,Cinza,192.11,1
+6212e258-81ce-4765-b8f5-a1b4bfb8ab46,19/11/2026,Curitiba,PR,SKU-9353,Boné Aba Curva,Branco,128.48,3
+71c51f4b-8ba6-4c6f-90eb-b8c1f0caa82b,09/11/2026,São Paulo,SP,SKU-4972,Boné Aba Curva,Cinza,71.21,3
+57b1860a-6cb1-4e0d-a1a3-2c8a3cb384c1,30/11/2026,Belo Horizonte,MG,SKU-8867,Camiseta Premium,Cinza,277.06,3
+57b1860a-6cb1-4e0d-a1a3-2c8a3cb384c1,30/11/2026,Belo Horizonte,MG,SKU-8318,Calça Jeans Slim,Azul,220.08,3
+57b1860a-6cb1-4e0d-a1a3-2c8a3cb384c1,30/11/2026,Belo Horizonte,MG,SKU-2133,Tênis Esportivo,Cinza,81.19,4
+2e2e458e-9ca8-4fea-b7b2-6acaf5413255,04/11/2026,Curitiba,PR,SKU-1368,Camiseta Premium,Branco,109.55,3
+2e2e458e-9ca8-4fea-b7b2-6acaf5413255,04/11/2026,Curitiba,PR,SKU-5327,Boné Aba Curva,Cinza,111.12,3
+2e2e458e-9ca8-4fea-b7b2-6acaf5413255,04/11/2026,Curitiba,PR,SKU-8279,Boné Aba Curva,Branco,251.06,4
+e8d1a1d9-75e7-462c-9d2e-9ea000dace30,21/11/2026,Curitiba,PR,SKU-8361,Tênis Esportivo,Azul,96.10,2
+e8d1a1d9-75e7-462c-9d2e-9ea000dace30,21/11/2026,Curitiba,PR,SKU-7775,Tênis Esportivo,Cinza,270.63,2
+1d022465-9ef5-4af5-8eb0-47dee7d0415b,29/11/2026,Salvador,BA,SKU-1704,Calça Jeans Slim,Azul,175.38,1
+0bea021e-e4e5-4ca1-ae69-63f3c857792b,29/11/2026,Rio de Janeiro,RJ,SKU-3432,Boné Aba Curva,Cinza,254.01,1
+0bea021e-e4e5-4ca1-ae69-63f3c857792b,29/11/2026,Rio de Janeiro,RJ,SKU-1486,Camiseta Premium,Azul,100.58,5
+0bea021e-e4e5-4ca1-ae69-63f3c857792b,29/11/2026,Rio de Janeiro,RJ,SKU-2440,Calça Jeans Slim,Preto,186.02,3
+8228b0db-3c97-4f92-b4b8-6d97b951a1cd,23/11/2026,Curitiba,PR,SKU-4672,Calça Jeans Slim,Preto,88.14,2
+8228b0db-3c97-4f92-b4b8-6d97b951a1cd,23/11/2026,Curitiba,PR,SKU-4104,Calça Jeans Slim,Azul,264.99,3
+8228b0db-3c97-4f92-b4b8-6d97b951a1cd,23/11/2026,Curitiba,PR,SKU-3971,Boné Aba Curva,Azul,151.15,4
+c94f2616-b130-4a8b-9c0d-53e8c86d7c94,27/10/2026,Rio de Janeiro,RJ,SKU-1339,Tênis Esportivo,Cinza,175.76,1
+c94f2616-b130-4a8b-9c0d-53e8c86d7c94,27/10/2026,Rio de Janeiro,RJ,SKU-4828,Boné Aba Curva,Branco,157.32,1
+7a9100f8-5375-4de6-95b4-119742f9549e,08/11/2026,Rio de Janeiro,RJ,SKU-3434,Boné Aba Curva,Branco,294.80,4
+21aa6aa1-2fe2-4953-a5c9-1e7b223916ef,30/11/2026,São Paulo,SP,SKU-6751,Tênis Esportivo,Azul,169.79,4
+21aa6aa1-2fe2-4953-a5c9-1e7b223916ef,30/11/2026,São Paulo,SP,SKU-7462,Boné Aba Curva,Branco,151.28,2
+21aa6aa1-2fe2-4953-a5c9-1e7b223916ef,30/11/2026,São Paulo,SP,SKU-8570,Calça Jeans Slim,Cinza,120.66,3
+1406afa4-76e2-4bd7-a2f9-2f70f73a6015,18/11/2026,Salvador,BA,SKU-3336,Calça Jeans Slim,Cinza,69.10,3
+a42a2a7c-0bf4-489d-8e0e-6d5ab06f33f0,27/10/2026,Curitiba,PR,SKU-1786,Camiseta Premium,Azul,186.70,3
+a42a2a7c-0bf4-489d-8e0e-6d5ab06f33f0,27/10/2026,Curitiba,PR,SKU-3810,Tênis Esportivo,Preto,158.20,5
+57369a9e-600a-48a4-8b3a-0384224bd07f,06/12/2026,Curitiba,PR,SKU-8025,Camiseta Premium,Branco,159.00,1
+57369a9e-600a-48a4-8b3a-0384224bd07f,06/12/2026,Curitiba,PR,SKU-9050,Calça Jeans Slim,Branco,106.91,4
+9bc54927-435e-4849-bf6f-c0ecbd9b0cb3,29/10/2026,Salvador,BA,SKU-9511,Calça Jeans Slim,Branco,62.55,3
+9bc54927-435e-4849-bf6f-c0ecbd9b0cb3,29/10/2026,Salvador,BA,SKU-9059,Camiseta Premium,Azul,159.05,1
+9bc54927-435e-4849-bf6f-c0ecbd9b0cb3,29/10/2026,Salvador,BA,SKU-4771,Tênis Esportivo,Cinza,289.81,5
+bc5ede58-d4c5-4100-802f-fe992346a0cd,13/10/2026,Salvador,BA,SKU-8340,Tênis Esportivo,Preto,100.00,1
+e93815c4-690b-4879-bc59-29e7a6022faf,04/11/2026,Salvador,BA,SKU-8682,Boné Aba Curva,Branco,183.32,4
+de3222b1-fe63-4d8a-a674-c01e7be45bf5,30/11/2026,Curitiba,PR,SKU-3016,Tênis Esportivo,Branco,263.15,3
+de3222b1-fe63-4d8a-a674-c01e7be45bf5,30/11/2026,Curitiba,PR,SKU-2352,Camiseta Premium,Azul,68.16,5
+c1f5e4f2-9190-4576-afc6-365f2b6cfb2e,11/11/2026,Curitiba,PR,SKU-8041,Tênis Esportivo,Azul,226.53,2
+0ede9b7e-979c-4d66-a9c1-bee88069b645,18/10/2026,Salvador,BA,SKU-3933,Camiseta Premium,Azul,197.27,5
+875356c3-a885-4ded-8bf3-68a85ca4db8c,21/11/2026,São Paulo,SP,SKU-4531,Calça Jeans Slim,Cinza,125.73,3
+875356c3-a885-4ded-8bf3-68a85ca4db8c,21/11/2026,São Paulo,SP,SKU-9051,Tênis Esportivo,Preto,243.90,3
+875356c3-a885-4ded-8bf3-68a85ca4db8c,21/11/2026,São Paulo,SP,SKU-6589,Camiseta Premium,Branco,261.22,2
+e4bedf21-a18c-4bbe-abfd-c6208d60fe0f,09/12/2026,Rio de Janeiro,RJ,SKU-4369,Calça Jeans Slim,Cinza,191.56,3
+00c871b6-265e-470a-90e8-a4d0729a4ae3,03/12/2026,Curitiba,PR,SKU-3025,Camiseta Premium,Azul,54.34,2
+00c871b6-265e-470a-90e8-a4d0729a4ae3,03/12/2026,Curitiba,PR,SKU-5293,Tênis Esportivo,Branco,286.74,4
+2620ab81-1353-4ca2-b64c-4165026de1af,27/11/2026,Curitiba,PR,SKU-1344,Calça Jeans Slim,Preto,224.52,5
+2620ab81-1353-4ca2-b64c-4165026de1af,27/11/2026,Curitiba,PR,SKU-8285,Boné Aba Curva,Branco,75.71,5
+2620ab81-1353-4ca2-b64c-4165026de1af,27/11/2026,Curitiba,PR,SKU-9250,Boné Aba Curva,Azul,211.85,5
+2426631c-ee45-4ae8-8605-5d3f8051e669,21/11/2026,Rio de Janeiro,RJ,SKU-7696,Tênis Esportivo,Branco,171.55,2
+02d38ee2-8939-40ea-98a1-e2b77c4eaba4,30/10/2026,São Paulo,SP,SKU-4593,Tênis Esportivo,Preto,67.57,3
+583356f9-ff2b-4e17-9473-2059809d1ead,18/11/2026,Curitiba,PR,SKU-8231,Camiseta Premium,Cinza,218.27,2
+27b56cfc-1fc2-4de6-a684-59e866eb4a75,31/10/2026,Curitiba,PR,SKU-5892,Camiseta Premium,Branco,224.51,4
+27b56cfc-1fc2-4de6-a684-59e866eb4a75,31/10/2026,Curitiba,PR,SKU-2559,Tênis Esportivo,Preto,222.16,1
+27b56cfc-1fc2-4de6-a684-59e866eb4a75,31/10/2026,Curitiba,PR,SKU-9932,Camiseta Premium,Azul,63.37,2
+044f5524-75eb-4460-9935-9698cbd727c1,13/10/2026,Belo Horizonte,MG,SKU-1520,Tênis Esportivo,Preto,294.82,2
+1eafe9fe-0dd7-4f70-a569-c6782aa63e11,22/11/2026,São Paulo,SP,SKU-7716,Camiseta Premium,Branco,257.87,4
+cb950b5a-a28f-45fe-839b-ab346c894d38,14/11/2026,Rio de Janeiro,RJ,SKU-8992,Calça Jeans Slim,Cinza,213.05,2
+cb950b5a-a28f-45fe-839b-ab346c894d38,14/11/2026,Rio de Janeiro,RJ,SKU-8512,Calça Jeans Slim,Azul,288.79,2
+cb950b5a-a28f-45fe-839b-ab346c894d38,14/11/2026,Rio de Janeiro,RJ,SKU-1318,Tênis Esportivo,Azul,172.39,4
+9d539f6a-87a9-4641-bb22-44baa3092b7d,07/11/2026,São Paulo,SP,SKU-2365,Calça Jeans Slim,Branco,96.41,5
+9d539f6a-87a9-4641-bb22-44baa3092b7d,07/11/2026,São Paulo,SP,SKU-5132,Calça Jeans Slim,Branco,81.93,3
+3e84dc89-0ce9-447f-b570-5ac1414be151,15/10/2026,Rio de Janeiro,RJ,SKU-2106,Boné Aba Curva,Branco,72.75,5
+3e84dc89-0ce9-447f-b570-5ac1414be151,15/10/2026,Rio de Janeiro,RJ,SKU-5229,Boné Aba Curva,Cinza,100.01,5
+398481de-3d8f-41f6-9fc4-8a98d5fb1a01,18/11/2026,Salvador,BA,SKU-9084,Boné Aba Curva,Preto,204.01,3
+398481de-3d8f-41f6-9fc4-8a98d5fb1a01,18/11/2026,Salvador,BA,SKU-9059,Camiseta Premium,Branco,184.81,3
+926e4270-ca16-4a3a-9d36-7211b42409a1,02/11/2026,Rio de Janeiro,RJ,SKU-1986,Boné Aba Curva,Azul,127.92,3
+926e4270-ca16-4a3a-9d36-7211b42409a1,02/11/2026,Rio de Janeiro,RJ,SKU-9552,Boné Aba Curva,Azul,261.02,5
+926e4270-ca16-4a3a-9d36-7211b42409a1,02/11/2026,Rio de Janeiro,RJ,SKU-8744,Tênis Esportivo,Branco,289.71,4
+40b29c59-c455-404d-a5fb-113d4fcb5503,22/10/2026,Curitiba,PR,SKU-6944,Camiseta Premium,Azul,264.06,2
+0ab567e0-acbc-4fde-85b3-81b207ffd5e6,31/10/2026,Curitiba,PR,SKU-2983,Camiseta Premium,Azul,124.96,4
+0ab567e0-acbc-4fde-85b3-81b207ffd5e6,31/10/2026,Curitiba,PR,SKU-3586,Boné Aba Curva,Azul,286.49,4
+0ab567e0-acbc-4fde-85b3-81b207ffd5e6,31/10/2026,Curitiba,PR,SKU-1953,Camiseta Premium,Branco,195.95,5
+dcc93ce3-0223-4454-975f-6069fd01513f,15/10/2026,Belo Horizonte,MG,SKU-7470,Tênis Esportivo,Preto,115.01,2
+dcc93ce3-0223-4454-975f-6069fd01513f,15/10/2026,Belo Horizonte,MG,SKU-5400,Calça Jeans Slim,Branco,215.49,1
+7839a6e4-5865-4baa-a233-941218f18106,21/10/2026,Salvador,BA,SKU-3049,Camiseta Premium,Preto,233.96,1
+7839a6e4-5865-4baa-a233-941218f18106,21/10/2026,Salvador,BA,SKU-8020,Calça Jeans Slim,Preto,103.79,1
+7839a6e4-5865-4baa-a233-941218f18106,21/10/2026,Salvador,BA,SKU-5437,Boné Aba Curva,Branco,160.71,1
+bab9c153-c637-43d6-890e-95c2dcd642c4,28/11/2026,Salvador,BA,SKU-9341,Camiseta Premium,Preto,211.61,1
+33ef625b-505a-45a5-afb9-ebc2c03aebbb,17/10/2026,Belo Horizonte,MG,SKU-8593,Calça Jeans Slim,Branco,211.06,2
+33ef625b-505a-45a5-afb9-ebc2c03aebbb,17/10/2026,Belo Horizonte,MG,SKU-7625,Tênis Esportivo,Preto,292.95,2
+1731cb17-6366-46c9-b15e-62e223f03b8d,27/11/2026,Belo Horizonte,MG,SKU-1233,Camiseta Premium,Preto,173.01,4
+6bfe8abd-6ce5-4f06-b06b-657c3299ee59,31/10/2026,Rio de Janeiro,RJ,SKU-7285,Boné Aba Curva,Branco,276.94,1
+6bfe8abd-6ce5-4f06-b06b-657c3299ee59,31/10/2026,Rio de Janeiro,RJ,SKU-8489,Calça Jeans Slim,Preto,56.32,1
+6bfe8abd-6ce5-4f06-b06b-657c3299ee59,31/10/2026,Rio de Janeiro,RJ,SKU-7847,Boné Aba Curva,Azul,164.98,2
+97ef1c1b-3622-45f1-a509-da2686dd8e0e,31/10/2026,Belo Horizonte,MG,SKU-1895,Calça Jeans Slim,Azul,60.96,3
+4363b434-f511-4957-b1a0-729a4b1545c3,13/11/2026,Rio de Janeiro,RJ,SKU-8333,Camiseta Premium,Branco,52.92,5
+ec491c27-d11d-4733-a81a-3bc77efa951b,04/11/2026,São Paulo,SP,SKU-3437,Camiseta Premium,Branco,141.88,3
+ec491c27-d11d-4733-a81a-3bc77efa951b,04/11/2026,São Paulo,SP,SKU-2340,Camiseta Premium,Azul,248.10,1
+2af60906-befc-400b-aeff-50e0ad183cec,24/10/2026,Belo Horizonte,MG,SKU-4156,Calça Jeans Slim,Azul,248.96,2
+2af60906-befc-400b-aeff-50e0ad183cec,24/10/2026,Belo Horizonte,MG,SKU-3347,Tênis Esportivo,Azul,297.95,4
+2af60906-befc-400b-aeff-50e0ad183cec,24/10/2026,Belo Horizonte,MG,SKU-2525,Calça Jeans Slim,Azul,69.38,4
+84010b2d-301a-4182-9599-5329cf716085,28/11/2026,Curitiba,PR,SKU-1564,Camiseta Premium,Branco,232.95,3
+3700e35f-7b65-43f8-90d8-3e63bd3d019e,18/11/2026,Curitiba,PR,SKU-5661,Camiseta Premium,Cinza,113.58,4
+0a0bb637-997a-42cf-b199-951f2935d514,18/11/2026,Belo Horizonte,MG,SKU-4321,Camiseta Premium,Branco,234.56,2
+d7fc4952-0be5-4f67-abd3-1aee47df5584,14/11/2026,Rio de Janeiro,RJ,SKU-5307,Boné Aba Curva,Cinza,199.55,5
+d7fc4952-0be5-4f67-abd3-1aee47df5584,14/11/2026,Rio de Janeiro,RJ,SKU-8499,Boné Aba Curva,Azul,58.12,1
+d7fc4952-0be5-4f67-abd3-1aee47df5584,14/11/2026,Rio de Janeiro,RJ,SKU-9639,Camiseta Premium,Preto,222.77,4
+0440e72a-ec12-4e38-9702-f4d1f98577a4,18/10/2026,Salvador,BA,SKU-2419,Boné Aba Curva,Cinza,78.01,1
+7c58148a-03b6-488d-90e3-f94600c10691,04/12/2026,Salvador,BA,SKU-2223,Tênis Esportivo,Branco,54.35,4
+7c58148a-03b6-488d-90e3-f94600c10691,04/12/2026,Salvador,BA,SKU-2305,Boné Aba Curva,Preto,227.53,3
+cc43e556-cc83-45f0-b8ba-b7f3b04d7a1b,05/12/2026,Rio de Janeiro,RJ,SKU-1188,Boné Aba Curva,Preto,247.36,2
+4abcfb33-d5d7-4544-a989-f8ff46253022,17/11/2026,Rio de Janeiro,RJ,SKU-9929,Calça Jeans Slim,Azul,111.49,4
+4abcfb33-d5d7-4544-a989-f8ff46253022,17/11/2026,Rio de Janeiro,RJ,SKU-8848,Tênis Esportivo,Azul,281.29,4
+4abcfb33-d5d7-4544-a989-f8ff46253022,17/11/2026,Rio de Janeiro,RJ,SKU-8974,Boné Aba Curva,Cinza,112.20,3
+eca4c6e8-1a6b-4a74-a53b-42c68ffb3a3c,05/12/2026,São Paulo,SP,SKU-4900,Boné Aba Curva,Cinza,200.96,5
+eca4c6e8-1a6b-4a74-a53b-42c68ffb3a3c,05/12/2026,São Paulo,SP,SKU-7046,Boné Aba Curva,Preto,135.16,2
+7af10b56-c3ca-4ad1-85bc-27ba49a70567,16/10/2026,Curitiba,PR,SKU-2927,Calça Jeans Slim,Preto,87.39,5
+ea275db7-db47-457a-8421-365c2216d74e,20/11/2026,São Paulo,SP,SKU-6647,Boné Aba Curva,Branco,147.62,1
+ea275db7-db47-457a-8421-365c2216d74e,20/11/2026,São Paulo,SP,SKU-6611,Boné Aba Curva,Cinza,75.61,4
+ea275db7-db47-457a-8421-365c2216d74e,20/11/2026,São Paulo,SP,SKU-4979,Tênis Esportivo,Cinza,57.97,4
+8ea70e4c-c1f4-442c-880d-8b32f81b82b9,06/11/2026,Belo Horizonte,MG,SKU-2253,Tênis Esportivo,Azul,225.53,4
+2e9ca674-d8d9-41e4-a012-c60b96980385,15/10/2026,Curitiba,PR,SKU-9842,Camiseta Premium,Preto,54.73,2
+53de084c-4aca-480d-a87b-1ff4d996192f,30/11/2026,Salvador,BA,SKU-1272,Camiseta Premium,Preto,165.64,5
+53de084c-4aca-480d-a87b-1ff4d996192f,30/11/2026,Salvador,BA,SKU-6145,Tênis Esportivo,Branco,118.22,1
+7ec1d1e8-23f6-4d45-acf8-36683d89bb72,21/10/2026,Rio de Janeiro,RJ,SKU-2335,Boné Aba Curva,Cinza,274.70,1
+f06a16c2-019c-4930-801c-d4345db888bb,13/10/2026,Belo Horizonte,MG,SKU-8655,Boné Aba Curva,Cinza,224.41,4
+f06a16c2-019c-4930-801c-d4345db888bb,13/10/2026,Belo Horizonte,MG,SKU-7782,Tênis Esportivo,Azul,216.43,4
+d581b9b3-8935-43fe-81ea-5eb08e0d9d3e,12/11/2026,Salvador,BA,SKU-5149,Boné Aba Curva,Azul,248.01,3
+d581b9b3-8935-43fe-81ea-5eb08e0d9d3e,12/11/2026,Salvador,BA,SKU-5541,Camiseta Premium,Branco,102.91,5
+d581b9b3-8935-43fe-81ea-5eb08e0d9d3e,12/11/2026,Salvador,BA,SKU-5208,Boné Aba Curva,Cinza,293.52,1
+3e18f949-ba61-4c8b-a8ec-c4e56b80154f,04/12/2026,Belo Horizonte,MG,SKU-9476,Calça Jeans Slim,Cinza,142.31,3
+3e18f949-ba61-4c8b-a8ec-c4e56b80154f,04/12/2026,Belo Horizonte,MG,SKU-6005,Boné Aba Curva,Preto,84.79,3
+6bcc20e2-ab6e-45b2-b524-cb5fbae9fd35,14/11/2026,São Paulo,SP,SKU-8582,Tênis Esportivo,Azul,156.23,1
+507a65bb-a130-45d8-b0a3-d0742246ea45,14/10/2026,Rio de Janeiro,RJ,SKU-3651,Camiseta Premium,Cinza,266.82,1
+507a65bb-a130-45d8-b0a3-d0742246ea45,14/10/2026,Rio de Janeiro,RJ,SKU-5766,Camiseta Premium,Branco,280.80,3
+507a65bb-a130-45d8-b0a3-d0742246ea45,14/10/2026,Rio de Janeiro,RJ,SKU-6045,Tênis Esportivo,Azul,72.81,1
+63d3d6c4-d1a1-4b70-b65f-25c1124c2c6e,15/11/2026,Curitiba,PR,SKU-2885,Boné Aba Curva,Cinza,140.47,5
+63d3d6c4-d1a1-4b70-b65f-25c1124c2c6e,15/11/2026,Curitiba,PR,SKU-5644,Tênis Esportivo,Azul,180.85,3
+d66a247c-ae6c-4e98-8ef8-f4edba0741e4,04/11/2026,Rio de Janeiro,RJ,SKU-4361,Tênis Esportivo,Preto,82.90,3
+d66a247c-ae6c-4e98-8ef8-f4edba0741e4,04/11/2026,Rio de Janeiro,RJ,SKU-7127,Boné Aba Curva,Azul,278.33,5
+6c25ff96-a9bf-40b7-b560-10c6f2c56213,25/11/2026,Belo Horizonte,MG,SKU-4375,Calça Jeans Slim,Cinza,145.52,2
+672877d8-becf-4029-8b4d-1a046218d47a,06/11/2026,Rio de Janeiro,RJ,SKU-9037,Tênis Esportivo,Azul,131.01,1
+672877d8-becf-4029-8b4d-1a046218d47a,06/11/2026,Rio de Janeiro,RJ,SKU-7995,Boné Aba Curva,Cinza,219.52,5
+36dddc80-f655-41ab-a1bf-bbd126027102,15/10/2026,Salvador,BA,SKU-9782,Calça Jeans Slim,Azul,87.81,3
+9f593d15-fa9f-4ff8-9a58-f75d0c8929c5,08/11/2026,Salvador,BA,SKU-5917,Tênis Esportivo,Azul,286.79,2
+9f593d15-fa9f-4ff8-9a58-f75d0c8929c5,08/11/2026,Salvador,BA,SKU-5992,Calça Jeans Slim,Preto,159.29,4
+bc87b45b-9d54-4a03-8927-2cbf276ea272,04/12/2026,São Paulo,SP,SKU-4258,Camiseta Premium,Branco,233.33,5
+95e9f0ca-a3b1-4e52-b082-0a8fc138a8ff,15/10/2026,São Paulo,SP,SKU-2682,Calça Jeans Slim,Branco,253.19,5
+59ce1817-66ff-49c5-b759-06a7dc86173c,01/11/2026,Curitiba,PR,SKU-6540,Calça Jeans Slim,Cinza,250.85,3
+5dcf24fc-a39c-4185-a270-2825bfcfb6a7,30/11/2026,Belo Horizonte,MG,SKU-9001,Boné Aba Curva,Preto,136.14,3
+5dcf24fc-a39c-4185-a270-2825bfcfb6a7,30/11/2026,Belo Horizonte,MG,SKU-4750,Calça Jeans Slim,Preto,141.05,2
+5dcf24fc-a39c-4185-a270-2825bfcfb6a7,30/11/2026,Belo Horizonte,MG,SKU-5877,Camiseta Premium,Cinza,57.78,2
+371a9519-44ae-4723-b77a-0fd5206494c2,03/12/2026,Curitiba,PR,SKU-5857,Tênis Esportivo,Branco,237.43,4
+267acc8b-8341-4ff2-9bdd-a71b208b0c3e,24/11/2026,Belo Horizonte,MG,SKU-1369,Calça Jeans Slim,Preto,187.02,2
+267acc8b-8341-4ff2-9bdd-a71b208b0c3e,24/11/2026,Belo Horizonte,MG,SKU-9248,Calça Jeans Slim,Branco,211.01,1
+2a0a4ce3-3cb8-452b-a78a-f91c0d922dbc,30/11/2026,Rio de Janeiro,RJ,SKU-6857,Camiseta Premium,Cinza,89.90,3
+2a0a4ce3-3cb8-452b-a78a-f91c0d922dbc,30/11/2026,Rio de Janeiro,RJ,SKU-7788,Tênis Esportivo,Cinza,254.97,2
+9170642f-9403-4df4-84de-dfab8fed4069,28/10/2026,Curitiba,PR,SKU-4683,Boné Aba Curva,Branco,276.35,4
+9170642f-9403-4df4-84de-dfab8fed4069,28/10/2026,Curitiba,PR,SKU-3681,Calça Jeans Slim,Cinza,274.07,4
+d8f0e278-31ad-4fc6-9d6d-3ae17a1b5a90,09/12/2026,Rio de Janeiro,RJ,SKU-1100,Boné Aba Curva,Preto,265.24,1
+884920d4-8742-49cf-9445-37558429737c,17/11/2026,Curitiba,PR,SKU-5037,Boné Aba Curva,Cinza,282.93,3
+884920d4-8742-49cf-9445-37558429737c,17/11/2026,Curitiba,PR,SKU-2946,Calça Jeans Slim,Preto,140.01,2
+caaacff4-8d35-4fc4-ba7c-dab7b1de17c8,12/10/2026,Curitiba,PR,SKU-3364,Tênis Esportivo,Azul,50.21,1
+71173ac7-2d95-4b19-a5c2-ecb6f7a84529,18/10/2026,São Paulo,SP,SKU-2163,Tênis Esportivo,Branco,76.16,5
+71173ac7-2d95-4b19-a5c2-ecb6f7a84529,18/10/2026,São Paulo,SP,SKU-3281,Tênis Esportivo,Azul,252.71,3
+ab1ceb6b-c2f0-4994-873d-5649442bb732,20/10/2026,Rio de Janeiro,RJ,SKU-9586,Tênis Esportivo,Cinza,228.05,2
+70132ac4-7541-4b69-b22f-bb48a2e23c71,03/12/2026,Curitiba,PR,SKU-7686,Camiseta Premium,Azul,105.87,3
+70132ac4-7541-4b69-b22f-bb48a2e23c71,03/12/2026,Curitiba,PR,SKU-5840,Camiseta Premium,Preto,162.74,2
+70132ac4-7541-4b69-b22f-bb48a2e23c71,03/12/2026,Curitiba,PR,SKU-1899,Calça Jeans Slim,Cinza,106.22,5
+09519691-bc8f-490e-a731-cd7b3e9bbbf3,20/10/2026,Belo Horizonte,MG,SKU-4169,Boné Aba Curva,Cinza,216.98,3
+09519691-bc8f-490e-a731-cd7b3e9bbbf3,20/10/2026,Belo Horizonte,MG,SKU-6683,Calça Jeans Slim,Preto,189.36,3
+09519691-bc8f-490e-a731-cd7b3e9bbbf3,20/10/2026,Belo Horizonte,MG,SKU-6104,Boné Aba Curva,Cinza,206.36,3
+bffe1253-47c2-48ac-a2c5-ba33994c5e40,27/10/2026,Belo Horizonte,MG,SKU-3192,Camiseta Premium,Branco,153.11,5
+bffe1253-47c2-48ac-a2c5-ba33994c5e40,27/10/2026,Belo Horizonte,MG,SKU-8042,Calça Jeans Slim,Preto,291.73,3
+bffe1253-47c2-48ac-a2c5-ba33994c5e40,27/10/2026,Belo Horizonte,MG,SKU-2053,Calça Jeans Slim,Azul,96.77,4
+735b51b9-25c2-4809-bf11-2e0e86a15e57,06/11/2026,Curitiba,PR,SKU-3818,Camiseta Premium,Preto,239.63,2
+735b51b9-25c2-4809-bf11-2e0e86a15e57,06/11/2026,Curitiba,PR,SKU-6671,Tênis Esportivo,Cinza,218.25,4
+06a0ed86-0705-433f-9762-54cdd73e809f,12/11/2026,Curitiba,PR,SKU-4698,Tênis Esportivo,Preto,276.16,3
+06a0ed86-0705-433f-9762-54cdd73e809f,12/11/2026,Curitiba,PR,SKU-5974,Boné Aba Curva,Preto,202.69,3
+06a0ed86-0705-433f-9762-54cdd73e809f,12/11/2026,Curitiba,PR,SKU-6802,Tênis Esportivo,Preto,92.93,2
+29b36d03-1761-42be-b694-c55921bfd030,02/11/2026,Curitiba,PR,SKU-3090,Tênis Esportivo,Cinza,198.34,2
+15abb945-3aac-43ae-84b7-684f0088392f,09/12/2026,Curitiba,PR,SKU-7450,Tênis Esportivo,Cinza,92.48,3
+761aca95-d243-4781-be89-3216f5651ec6,10/11/2026,Belo Horizonte,MG,SKU-6425,Calça Jeans Slim,Azul,214.97,3
+761aca95-d243-4781-be89-3216f5651ec6,10/11/2026,Belo Horizonte,MG,SKU-7267,Camiseta Premium,Azul,93.19,4
+761aca95-d243-4781-be89-3216f5651ec6,10/11/2026,Belo Horizonte,MG,SKU-6108,Boné Aba Curva,Cinza,263.82,4
+5c6a6c41-d235-4e62-a3aa-42ace5b43663,27/11/2026,Curitiba,PR,SKU-7198,Tênis Esportivo,Cinza,181.47,2
+62f2a331-0d0c-414a-bdf8-78c678dd99f4,15/10/2026,São Paulo,SP,SKU-8609,Camiseta Premium,Cinza,83.53,4
+62f2a331-0d0c-414a-bdf8-78c678dd99f4,15/10/2026,São Paulo,SP,SKU-7525,Boné Aba Curva,Cinza,266.98,5
+62f2a331-0d0c-414a-bdf8-78c678dd99f4,15/10/2026,São Paulo,SP,SKU-7927,Tênis Esportivo,Cinza,290.83,4
+11f7baf2-5cfd-442d-86ec-8fe82491454e,01/12/2026,Curitiba,PR,SKU-3130,Boné Aba Curva,Preto,135.90,4
+1f82e3da-28c2-45ff-954e-aef147f8ac7e,11/11/2026,São Paulo,SP,SKU-7121,Tênis Esportivo,Preto,295.19,2
+807f6873-26e9-4365-a1ff-0208ee7d3341,19/10/2026,Curitiba,PR,SKU-4674,Calça Jeans Slim,Cinza,211.25,1
+807f6873-26e9-4365-a1ff-0208ee7d3341,19/10/2026,Curitiba,PR,SKU-2142,Calça Jeans Slim,Cinza,152.21,2
+807f6873-26e9-4365-a1ff-0208ee7d3341,19/10/2026,Curitiba,PR,SKU-2461,Boné Aba Curva,Azul,133.63,3
+ffa8f9b5-2ce3-4283-8c04-258eed7c6893,01/12/2026,Curitiba,PR,SKU-8021,Tênis Esportivo,Branco,209.02,1
+ffa8f9b5-2ce3-4283-8c04-258eed7c6893,01/12/2026,Curitiba,PR,SKU-2220,Tênis Esportivo,Azul,179.23,1
+ffa8f9b5-2ce3-4283-8c04-258eed7c6893,01/12/2026,Curitiba,PR,SKU-4016,Calça Jeans Slim,Branco,102.41,3
+ccddf2fd-11d0-475b-a195-dae90e9b4910,15/10/2026,Rio de Janeiro,RJ,SKU-7801,Camiseta Premium,Branco,256.78,1
+ccddf2fd-11d0-475b-a195-dae90e9b4910,15/10/2026,Rio de Janeiro,RJ,SKU-7744,Calça Jeans Slim,Branco,144.14,5
+d7912e58-df5b-406b-89b5-fe2cbd038544,01/11/2026,Curitiba,PR,SKU-9058,Tênis Esportivo,Preto,283.56,1
+d7912e58-df5b-406b-89b5-fe2cbd038544,01/11/2026,Curitiba,PR,SKU-8506,Camiseta Premium,Branco,270.80,1
+36289f84-b141-43b8-bee4-26b847d787d7,15/11/2026,Belo Horizonte,MG,SKU-6749,Camiseta Premium,Branco,276.02,5
+36289f84-b141-43b8-bee4-26b847d787d7,15/11/2026,Belo Horizonte,MG,SKU-3831,Calça Jeans Slim,Azul,257.14,4
+36289f84-b141-43b8-bee4-26b847d787d7,15/11/2026,Belo Horizonte,MG,SKU-2154,Tênis Esportivo,Cinza,222.36,2
+929110fc-09ab-4b03-8cee-e6df0940b774,27/11/2026,Salvador,BA,SKU-9292,Camiseta Premium,Azul,280.42,1
+859ec710-affe-4592-9adc-f55ff588a884,14/11/2026,São Paulo,SP,SKU-6652,Tênis Esportivo,Branco,155.44,3
+859ec710-affe-4592-9adc-f55ff588a884,14/11/2026,São Paulo,SP,SKU-5041,Calça Jeans Slim,Preto,212.21,3
+859ec710-affe-4592-9adc-f55ff588a884,14/11/2026,São Paulo,SP,SKU-4086,Boné Aba Curva,Branco,92.12,1
+f5f500bd-7574-4494-9f4b-ecc35192eac6,23/10/2026,Rio de Janeiro,RJ,SKU-7011,Calça Jeans Slim,Preto,156.99,5
+f5f500bd-7574-4494-9f4b-ecc35192eac6,23/10/2026,Rio de Janeiro,RJ,SKU-9285,Boné Aba Curva,Cinza,292.61,1
+f5f500bd-7574-4494-9f4b-ecc35192eac6,23/10/2026,Rio de Janeiro,RJ,SKU-2325,Tênis Esportivo,Preto,284.12,5
+8d247ea4-0fd4-484b-ab8c-7ae8d5435a0c,07/12/2026,Salvador,BA,SKU-4340,Boné Aba Curva,Preto,223.94,3
+d34e8a32-8b67-433e-acd7-c3317fe5b40a,16/10/2026,Salvador,BA,SKU-2743,Tênis Esportivo,Branco,120.79,4
+d34e8a32-8b67-433e-acd7-c3317fe5b40a,16/10/2026,Salvador,BA,SKU-8740,Camiseta Premium,Cinza,200.85,1
+d34e8a32-8b67-433e-acd7-c3317fe5b40a,16/10/2026,Salvador,BA,SKU-8729,Camiseta Premium,Azul,257.27,4
+05a89117-a1d6-4139-b6a5-ac4fa6d2f380,22/11/2026,Salvador,BA,SKU-3953,Tênis Esportivo,Preto,210.94,2
+05a89117-a1d6-4139-b6a5-ac4fa6d2f380,22/11/2026,Salvador,BA,SKU-6705,Calça Jeans Slim,Branco,70.96,5
+be4c1b60-d921-4ddf-adf3-b4aa464539fa,26/10/2026,Belo Horizonte,MG,SKU-7037,Camiseta Premium,Cinza,60.63,1
+be4c1b60-d921-4ddf-adf3-b4aa464539fa,26/10/2026,Belo Horizonte,MG,SKU-2009,Camiseta Premium,Cinza,107.57,3
+3747fdaf-2a89-4188-a31a-0ded98a1d91e,25/11/2026,Belo Horizonte,MG,SKU-6953,Camiseta Premium,Branco,299.21,4
+84753ecb-8de5-46a2-af9c-e6ae1503b49d,18/11/2026,São Paulo,SP,SKU-6311,Calça Jeans Slim,Azul,126.53,4
+fcb52225-aade-45d3-b279-b07a98e72dfa,21/11/2026,Curitiba,PR,SKU-9298,Camiseta Premium,Preto,74.86,3
+7c8968c5-602e-442c-b728-188f102e5a12,02/11/2026,Rio de Janeiro,RJ,SKU-1732,Calça Jeans Slim,Branco,175.70,4
+518f23eb-b739-41ce-8051-63dd3dffcc8c,02/11/2026,Salvador,BA,SKU-9344,Calça Jeans Slim,Cinza,250.94,1
+ea6ae1c4-6dad-4a92-a756-98035693fce7,27/11/2026,São Paulo,SP,SKU-9984,Calça Jeans Slim,Azul,215.10,3
+ea6ae1c4-6dad-4a92-a756-98035693fce7,27/11/2026,São Paulo,SP,SKU-4902,Camiseta Premium,Preto,138.79,5
+fe0982a4-f57c-4a60-a84c-d1e80709ee30,23/10/2026,Salvador,BA,SKU-8662,Calça Jeans Slim,Preto,118.35,1
+fe0982a4-f57c-4a60-a84c-d1e80709ee30,23/10/2026,Salvador,BA,SKU-4707,Boné Aba Curva,Preto,50.15,5
+31c3455a-4ded-48f5-9df0-6420f8f8e19f,07/11/2026,São Paulo,SP,SKU-7077,Boné Aba Curva,Preto,118.57,3
+ad340a6c-5f0c-47bf-ac48-3e7680b083a8,18/11/2026,Belo Horizonte,MG,SKU-1164,Tênis Esportivo,Azul,126.05,3
+1e513254-9508-495c-a749-756ce5acc509,06/12/2026,Salvador,BA,SKU-2745,Tênis Esportivo,Branco,104.23,4
+462deb7b-b877-46b5-81cf-38c37ea6a7e1,14/10/2026,Curitiba,PR,SKU-4549,Calça Jeans Slim,Azul,170.96,4
+7654b91b-0472-4381-8daf-92476a6f9921,15/11/2026,São Paulo,SP,SKU-3254,Tênis Esportivo,Preto,186.13,5
+7654b91b-0472-4381-8daf-92476a6f9921,15/11/2026,São Paulo,SP,SKU-3017,Camiseta Premium,Azul,209.26,5
+29c041c2-a502-449e-86cc-e524553d131c,18/11/2026,Curitiba,PR,SKU-6189,Camiseta Premium,Azul,183.32,5
+f3573da6-7d39-4667-bc62-4eb137de2d99,10/12/2026,Curitiba,PR,SKU-9863,Calça Jeans Slim,Azul,264.08,3
+f8203b0e-9f8e-41e5-9fdb-e2792f51c579,02/12/2026,Rio de Janeiro,RJ,SKU-3433,Calça Jeans Slim,Cinza,259.54,2
+7cd9040a-e8f1-4710-9eea-cd18d5a96e75,07/12/2026,Belo Horizonte,MG,SKU-4629,Calça Jeans Slim,Cinza,110.64,5
+7cd9040a-e8f1-4710-9eea-cd18d5a96e75,07/12/2026,Belo Horizonte,MG,SKU-7495,Boné Aba Curva,Preto,286.07,2
+7cd9040a-e8f1-4710-9eea-cd18d5a96e75,07/12/2026,Belo Horizonte,MG,SKU-3878,Boné Aba Curva,Cinza,214.25,5
+e92d081d-0330-4696-a337-fb9322a89ee8,31/10/2026,Rio de Janeiro,RJ,SKU-4973,Calça Jeans Slim,Preto,180.80,3
+5ef6688c-1fc1-45e0-a6a1-6d9855e61c84,29/10/2026,Salvador,BA,SKU-5367,Boné Aba Curva,Preto,283.71,5
+5ef6688c-1fc1-45e0-a6a1-6d9855e61c84,29/10/2026,Salvador,BA,SKU-8840,Boné Aba Curva,Preto,258.08,2
+5ef6688c-1fc1-45e0-a6a1-6d9855e61c84,29/10/2026,Salvador,BA,SKU-5602,Camiseta Premium,Azul,287.67,5
+bac14fa8-7ab8-49dd-8e27-6ae885fd7fb6,23/11/2026,Curitiba,PR,SKU-4232,Calça Jeans Slim,Branco,111.92,1
+bac14fa8-7ab8-49dd-8e27-6ae885fd7fb6,23/11/2026,Curitiba,PR,SKU-6386,Calça Jeans Slim,Azul,212.36,5
+bac14fa8-7ab8-49dd-8e27-6ae885fd7fb6,23/11/2026,Curitiba,PR,SKU-6083,Boné Aba Curva,Branco,96.03,3
+33c69ae0-4ae4-4eb6-8653-2edeafab119c,04/11/2026,Belo Horizonte,MG,SKU-7656,Camiseta Premium,Azul,119.08,3
+33c69ae0-4ae4-4eb6-8653-2edeafab119c,04/11/2026,Belo Horizonte,MG,SKU-4979,Camiseta Premium,Preto,155.76,2
+f55e6f74-e8b3-4888-aa43-26058895754e,09/12/2026,Salvador,BA,SKU-9112,Camiseta Premium,Azul,262.85,4
+f55e6f74-e8b3-4888-aa43-26058895754e,09/12/2026,Salvador,BA,SKU-4707,Boné Aba Curva,Azul,197.52,1
+d83d79ee-299a-4e94-be5f-f785fb0b02ad,25/11/2026,Salvador,BA,SKU-2447,Tênis Esportivo,Azul,285.01,2
+d83d79ee-299a-4e94-be5f-f785fb0b02ad,25/11/2026,Salvador,BA,SKU-9949,Tênis Esportivo,Preto,227.65,1
+b3fa2f14-64c8-48c9-9ce6-69b1f8ffb5b1,11/11/2026,Belo Horizonte,MG,SKU-8353,Calça Jeans Slim,Cinza,80.18,5
+087954e4-03ce-4d82-ab70-7d8736e6f81f,05/11/2026,Curitiba,PR,SKU-1950,Tênis Esportivo,Preto,114.82,2
+087954e4-03ce-4d82-ab70-7d8736e6f81f,05/11/2026,Curitiba,PR,SKU-2544,Calça Jeans Slim,Cinza,263.53,2
+087954e4-03ce-4d82-ab70-7d8736e6f81f,05/11/2026,Curitiba,PR,SKU-4953,Calça Jeans Slim,Branco,113.64,5
+e0ac8b15-8e02-43db-8f31-ded88462bf74,01/12/2026,Curitiba,PR,SKU-7951,Calça Jeans Slim,Cinza,291.28,1
+e0ac8b15-8e02-43db-8f31-ded88462bf74,01/12/2026,Curitiba,PR,SKU-2716,Camiseta Premium,Branco,73.97,5
+ef35b5f3-c4af-4af5-aec9-578b4f9d80ac,18/10/2026,Belo Horizonte,MG,SKU-1840,Tênis Esportivo,Preto,257.37,1
+ef35b5f3-c4af-4af5-aec9-578b4f9d80ac,18/10/2026,Belo Horizonte,MG,SKU-5670,Boné Aba Curva,Azul,64.45,3
+3d0ab478-414a-4e6b-b4ca-d39c97413fa3,28/10/2026,Belo Horizonte,MG,SKU-6164,Tênis Esportivo,Cinza,243.90,4
+3d0ab478-414a-4e6b-b4ca-d39c97413fa3,28/10/2026,Belo Horizonte,MG,SKU-3061,Camiseta Premium,Preto,99.48,4
+af6b5103-4ef9-4429-8056-88bd38c0039d,16/11/2026,Curitiba,PR,SKU-1072,Boné Aba Curva,Azul,206.42,2
+9576330d-f53a-4cb8-b3e5-9e5a8ebd8fbb,13/11/2026,Curitiba,PR,SKU-7090,Calça Jeans Slim,Branco,213.39,1
+2eb06082-cf5e-4580-ab77-7513b328d59f,15/11/2026,Belo Horizonte,MG,SKU-4589,Boné Aba Curva,Preto,285.73,4
+2eb06082-cf5e-4580-ab77-7513b328d59f,15/11/2026,Belo Horizonte,MG,SKU-7343,Tênis Esportivo,Preto,69.73,3
+a024b28b-8785-4c9e-afee-16bef0cc158e,14/10/2026,Belo Horizonte,MG,SKU-6270,Boné Aba Curva,Preto,195.15,5
+a024b28b-8785-4c9e-afee-16bef0cc158e,14/10/2026,Belo Horizonte,MG,SKU-9835,Tênis Esportivo,Azul,191.75,5
+a024b28b-8785-4c9e-afee-16bef0cc158e,14/10/2026,Belo Horizonte,MG,SKU-2459,Boné Aba Curva,Cinza,263.11,5
+ef4bbde2-dd7d-4303-9efc-45e75191c94f,15/10/2026,Rio de Janeiro,RJ,SKU-2380,Tênis Esportivo,Cinza,120.54,2
+ef4bbde2-dd7d-4303-9efc-45e75191c94f,15/10/2026,Rio de Janeiro,RJ,SKU-4461,Boné Aba Curva,Branco,212.07,5
+ef4bbde2-dd7d-4303-9efc-45e75191c94f,15/10/2026,Rio de Janeiro,RJ,SKU-5320,Tênis Esportivo,Preto,245.20,1
+385e64c0-013a-447a-9bce-22a5685fc6d7,21/10/2026,São Paulo,SP,SKU-8036,Boné Aba Curva,Preto,184.77,3
+385e64c0-013a-447a-9bce-22a5685fc6d7,21/10/2026,São Paulo,SP,SKU-8821,Boné Aba Curva,Cinza,98.77,5
+385e64c0-013a-447a-9bce-22a5685fc6d7,21/10/2026,São Paulo,SP,SKU-1182,Tênis Esportivo,Azul,200.95,4
+970f4e5d-324a-4935-9fd1-4b4bb364429c,03/11/2026,Belo Horizonte,MG,SKU-8254,Camiseta Premium,Branco,51.93,2
+5a60360e-7d5d-4f98-b99c-73f78eae352f,24/10/2026,Belo Horizonte,MG,SKU-2511,Calça Jeans Slim,Preto,291.66,4
+5a60360e-7d5d-4f98-b99c-73f78eae352f,24/10/2026,Belo Horizonte,MG,SKU-3482,Boné Aba Curva,Azul,105.33,4
+84abf236-2957-4e3b-ac4a-85fc9a79d767,02/11/2026,Curitiba,PR,SKU-9535,Tênis Esportivo,Cinza,272.88,3
+84abf236-2957-4e3b-ac4a-85fc9a79d767,02/11/2026,Curitiba,PR,SKU-3282,Camiseta Premium,Azul,283.93,4
+49314c2e-7c47-4659-b837-f9f9218319e3,29/10/2026,Curitiba,PR,SKU-2051,Camiseta Premium,Cinza,220.47,2
+49314c2e-7c47-4659-b837-f9f9218319e3,29/10/2026,Curitiba,PR,SKU-8969,Tênis Esportivo,Preto,135.76,1
+49314c2e-7c47-4659-b837-f9f9218319e3,29/10/2026,Curitiba,PR,SKU-6865,Calça Jeans Slim,Branco,51.58,4
+1e33b9ce-c5f3-4edc-9646-45eadf3362e2,02/12/2026,Belo Horizonte,MG,SKU-3378,Boné Aba Curva,Branco,179.94,2
+c788d598-fa1a-40cb-89a3-c23651565186,07/12/2026,Rio de Janeiro,RJ,SKU-7524,Tênis Esportivo,Preto,241.36,1
+b50165cf-ae59-4ecb-8d82-fa9a594e3360,28/11/2026,Curitiba,PR,SKU-9930,Boné Aba Curva,Preto,157.35,3
+b50165cf-ae59-4ecb-8d82-fa9a594e3360,28/11/2026,Curitiba,PR,SKU-3918,Camiseta Premium,Branco,83.20,3
+4530f3e9-5c12-443a-8ddb-8a3857b7ecdb,05/11/2026,Rio de Janeiro,RJ,SKU-2988,Calça Jeans Slim,Cinza,259.70,5
+d93462be-febc-4980-91fd-5c7eac2957b9,21/10/2026,Curitiba,PR,SKU-7524,Calça Jeans Slim,Azul,196.18,4
+e53f4f27-a4b6-4dfe-ba3f-8c7180da8f03,03/11/2026,Salvador,BA,SKU-4768,Camiseta Premium,Preto,229.52,3
+e53f4f27-a4b6-4dfe-ba3f-8c7180da8f03,03/11/2026,Salvador,BA,SKU-1780,Tênis Esportivo,Cinza,241.05,3
+e5b21b08-0819-470a-a143-ccfbdda10832,17/11/2026,São Paulo,SP,SKU-7532,Camiseta Premium,Azul,221.45,1
+aa998e99-ec72-4384-9b39-819e52289314,18/10/2026,Curitiba,PR,SKU-8419,Boné Aba Curva,Branco,70.35,4
+aa998e99-ec72-4384-9b39-819e52289314,18/10/2026,Curitiba,PR,SKU-9345,Boné Aba Curva,Preto,200.84,5
+1da88bea-1337-4227-8870-00fb79f23a66,05/12/2026,Curitiba,PR,SKU-3876,Camiseta Premium,Branco,206.71,1
+0827b656-3121-4aba-b235-442d1c09c614,13/11/2026,Curitiba,PR,SKU-2914,Calça Jeans Slim,Cinza,272.37,1
+0827b656-3121-4aba-b235-442d1c09c614,13/11/2026,Curitiba,PR,SKU-7059,Tênis Esportivo,Azul,267.79,4
+da1d96fc-07e9-47a5-b9ac-bc8da63467da,04/11/2026,Salvador,BA,SKU-2925,Camiseta Premium,Cinza,271.01,4
+da1d96fc-07e9-47a5-b9ac-bc8da63467da,04/11/2026,Salvador,BA,SKU-7123,Boné Aba Curva,Preto,208.32,4
+da1d96fc-07e9-47a5-b9ac-bc8da63467da,04/11/2026,Salvador,BA,SKU-4800,Tênis Esportivo,Branco,112.56,4
+64eae2e2-c499-4a88-850d-2fb492cb28f2,05/11/2026,Rio de Janeiro,RJ,SKU-4273,Tênis Esportivo,Azul,237.73,2
+64eae2e2-c499-4a88-850d-2fb492cb28f2,05/11/2026,Rio de Janeiro,RJ,SKU-6084,Tênis Esportivo,Cinza,91.66,1
+64eae2e2-c499-4a88-850d-2fb492cb28f2,05/11/2026,Rio de Janeiro,RJ,SKU-6250,Calça Jeans Slim,Preto,213.17,4
+d57e178d-1f1c-44dd-b8fc-9fbbf31d976b,26/11/2026,Curitiba,PR,SKU-7944,Camiseta Premium,Preto,221.34,2
+72865649-99c1-4f88-b546-29f18a006221,09/11/2026,Curitiba,PR,SKU-7019,Camiseta Premium,Cinza,204.18,1
+72865649-99c1-4f88-b546-29f18a006221,09/11/2026,Curitiba,PR,SKU-4085,Camiseta Premium,Cinza,140.31,2
+72865649-99c1-4f88-b546-29f18a006221,09/11/2026,Curitiba,PR,SKU-4468,Calça Jeans Slim,Preto,292.53,2
